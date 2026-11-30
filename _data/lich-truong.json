@@ -1,32 +1,8 @@
 {
-  "updated": "2026-11-28T17:40:01Z",
-  "start": "2026-11-14",
-  "end": "2027-01-27",
+  "updated": "2026-11-30T00:30:27Z",
+  "start": "2026-11-16",
+  "end": "2027-01-29",
   "data": [
-    {
-      "id": "13210",
-      "sdate": "2026-11-15",
-      "stime": "06:00:00",
-      "content": "<p>Thủ lĩnh học đường - Honda Young Mode</p>\n",
-      "stakeholder": "<p>-Ban tổ chức v&agrave; Tổ gi&uacute;p việc theo Quyết định số <a href=\"uploads/LichCongTac/11_2026/830_QD_DHKT.pdf\">830/QĐ-ĐHKT</a></p>\n\n<p>- SV được điều động</p>\n\n<p>- Sinh vi&ecirc;n quan t&acirc;m</p>\n",
-      "location": "Trường Đại học Kinh tế",
-      "host": "Hiệu trưởng",
-      "approved": "1",
-      "postdate": "2026-11-06 21:56:56",
-      "lang": "vn"
-    },
-    {
-      "id": "13209",
-      "sdate": "2026-11-15",
-      "stime": "14:00:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Thi đấu chung kết v&agrave; Bế mạc, trao thưởng Giải B&oacute;ng chuyền vi&ecirc;n chức, người lao động Đại học Huế, lần thứ XI, năm 2026</span></span></p>\n",
-      "stakeholder": "<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Đại biểu mời (c&oacute; Giấy mời ri&ecirc;ng);</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- Ban Chấp h&agrave;nh C&ocirc;ng đo&agrave;n Đại học Huế;</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- Chủ tịch c&aacute;c C&ocirc;ng đo&agrave;n cơ sở trực thuộc;</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- Ban Tổ chức v&agrave; Tổ gi&uacute;p việc Giải: Th&agrave;nh vi&ecirc;n theo Quyết định </span></span><a href=\"https://qldh.hueuni.edu.vn/data/2026/9/Quyet_dinh_thanh_lap_Ban_To_chuc_va_To_giup_viec_Giai_Bong_chuyen_vien_chuc,_nguoi_lao_dong_Dai_hoc_Hue_lan_thu_XI,_nam_2026.pdf\" target=\"_blank\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">181/QĐ-CĐ</span></span></a><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"> ng&agrave;y 30/9/2026 của BCH C&ocirc;ng đo&agrave;n Đại học Huế;</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- C&aacute;c Đội tham dự Giải;</span></span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- Vi&ecirc;n chức, người lao động v&agrave; sinh vi&ecirc;n Đại học Huế quan t&acirc;m</span></span></p>\n",
-      "location": "Nhà thi đấu Khoa Giáo dục thể chất- Đại học Huế, số 52 Hồ Đắc Di, phường An Cựu",
-      "host": "Chủ tịch Công đoàn Đại học Huế - Trưởng Ban Tổ chức",
-      "approved": "1",
-      "postdate": "2026-11-06 18:26:44",
-      "lang": "vn"
-    },
     {
       "id": "13214",
       "sdate": "2026-11-16",

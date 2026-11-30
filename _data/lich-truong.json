@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T00:30:27Z",
+  "updated": "2026-11-30T14:01:34Z",
   "start": "2026-11-16",
   "end": "2027-01-29",
   "data": [
@@ -544,18 +544,6 @@
       "lang": "vn"
     },
     {
-      "id": "13260",
-      "sdate": "2026-12-01",
-      "stime": "09:00:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Hội đồng x&aacute;c định danh mục đề tài khoa học v&agrave; c&ocirc;ng nghệ cấp cơ sở năm 2027</span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Th&agrave;nh vi&ecirc;n Hội đồng theo Quyết định số <a href=\"/uploads/LichCongTac/11_2026/879_QD_DHKT.pdf\">879/QĐ-ĐHKT</a></span></span></p>\n",
-      "location": "Phòng họp 2",
-      "host": "Chủ tịch HĐ- Phó Hiệu trưởng Bùi Đức Tính",
-      "approved": "1",
-      "postdate": "2026-11-28 07:38:46",
-      "lang": "vn"
-    },
-    {
       "id": "13261",
       "sdate": "2026-12-01",
       "stime": "17:00:00",
@@ -584,7 +572,7 @@
       "sdate": "2026-12-02",
       "stime": "09:30:00",
       "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Họp Ban soạn thảo Quy chế thực hiện d&acirc;n chủ cơ sở của Trường ĐHKT</span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Ban soạn thảo theo Quyết định</span></span></p>\n",
+      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Ban soạn thảo theo Quyết định số <a href=\"uploads/LichCongTac/11_2026/887_QD_DHKT.pdf\">887/QĐ-ĐHKT</a></span></span></p>\n",
       "location": "Phòng họp 3",
       "host": "Trưởng ban – Hiệu trưởng",
       "approved": "1",
@@ -625,6 +613,18 @@
       "host": "Lãnh đạo Ban Tổ chức cán bộ",
       "approved": "1",
       "postdate": "2026-11-28 07:42:12",
+      "lang": "vn"
+    },
+    {
+      "id": "13260",
+      "sdate": "2026-12-03",
+      "stime": "09:00:00",
+      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Hội đồng x&aacute;c định danh mục đề tài khoa học v&agrave; c&ocirc;ng nghệ cấp cơ sở năm 2027</span></span></p>\n",
+      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Th&agrave;nh vi&ecirc;n Hội đồng theo Quyết định số <a href=\"/uploads/LichCongTac/11_2026/879_QD_DHKT.pdf\">879/QĐ-ĐHKT</a></span></span></p>\n",
+      "location": "Phòng họp 2",
+      "host": "Chủ tịch HĐ- Phó Hiệu trưởng Bùi Đức Tính",
+      "approved": "1",
+      "postdate": "2026-11-28 07:38:46",
       "lang": "vn"
     },
     {

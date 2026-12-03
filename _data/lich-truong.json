@@ -1,44 +1,8 @@
 {
-  "updated": "2026-12-02T03:08:05Z",
-  "start": "2026-11-18",
-  "end": "2027-01-31",
+  "updated": "2026-12-03T02:43:06Z",
+  "start": "2026-11-19",
+  "end": "2027-02-01",
   "data": [
-    {
-      "id": "13221",
-      "sdate": "2026-11-18",
-      "stime": "07:30:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Chương tr&igrave;nh Unitour 2026 &quot; Thương mại điện tử cho sinh vi&ecirc;n&quot;</span></span></p>\n",
-      "stakeholder": "<p style=\"margin-left:48px; text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Đại biểu mời;</span></span></span></span></p>\n\n<p style=\"margin-left:48px; text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Ban tổ chức theo Quyết định số <a href=\"/uploads/LichCongTac/11_2026/834_QD_DHKT.pdf\">834/QĐ- ĐHKT</a>;</span></span></span></span></p>\n\n<p style=\"margin-left:48px; text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Đại diện L&atilde;nh đạo c&aacute;c khoa</span></span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Sinh vi&ecirc;n được điều động.</span></span></p>\n",
-      "location": "Hội trường nhà Hành chính",
-      "host": "Phó Hiệu trưởng Phan Thanh Hoàn",
-      "approved": "1",
-      "postdate": "2026-11-13 16:08:14",
-      "lang": "vn"
-    },
-    {
-      "id": "13222",
-      "sdate": "2026-11-18",
-      "stime": "09:00:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Đại học Huế tổ chức Lễ Kỷ niệm ng&agrave;y Nh&agrave; gi&aacute;o Việt Nam 20/11</span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">* Đại biểu th&agrave;nh phố Huế (c&oacute; giấy mời ri&ecirc;ng).<br />\n* Đại học Huế<br />\n- Ban Thường vụ Đảng ủy;&nbsp;<br />\n- Quyền Gi&aacute;m đốc; c&aacute;c Ph&oacute; Gi&aacute;m đốc;&nbsp;<br />\n- L&atilde;nh đạo c&aacute;c văn ph&ograve;ng, ban chức năng;<br />\n- Nguy&ecirc;n Gi&aacute;m đốc, Ph&oacute; Gi&aacute;m đốc Đại học Huế; nguy&ecirc;n l&atilde;nh đạo c&aacute;c Văn ph&ograve;ng, c&aacute;c Ban chức năng (đang c&ocirc;ng t&aacute;c hoặc nghỉ hưu tại Huế);<br />\n- Chủ tịch C&ocirc;ng đo&agrave;n, B&iacute; thư Đo&agrave;n Thanh ni&ecirc;n, Chủ tịch Hội Sinh vi&ecirc;n, Chủ tịch Hội Cựu chiến binh, Trưởng Ban Nữ c&ocirc;ng quần ch&uacute;ng;<br />\n- Chủ tịch Hội cựu gi&aacute;o chức Cơ quan Đại học Huế;<br />\n- C&aacute;c Gi&aacute;o sư, Ph&oacute; gi&aacute;o sư, Nh&agrave; gi&aacute;o Nh&acirc;n d&acirc;n, Nh&agrave; gi&aacute;o Ưu t&uacute;, Thầy thuốc Nh&acirc;n d&acirc;n, Thầy thuốc Ưu t&uacute; đang c&ocirc;ng t&aacute;c hoặc nghỉ hưu tại Huế;<br />\n- Đại diện tập thể v&agrave; c&aacute; nh&acirc;n được khen thưởng.<br />\n* C&aacute;c trường đại học th&agrave;nh vi&ecirc;n; đơn vị trực thuộc v&agrave; thuộc ĐHH<br />\n- B&iacute; thư Đảng ủy; Hiệu trưởng, Ph&oacute; Hiệu trưởng trường đại học th&agrave;nh vi&ecirc;n;<br />\n- Chủ tịch Hội Cựu gi&aacute;o chức trường đại học th&agrave;nh vi&ecirc;n;&nbsp;<br />\n- Trưởng, ph&oacute; trưởng c&aacute;c đơn vị thuộc, trực thuộc;<br />\n- C&aacute;c Gi&aacute;o sư, Ph&oacute; gi&aacute;o sư, Nh&agrave; gi&aacute;o Nh&acirc;n d&acirc;n, Nh&agrave; gi&aacute;o Ưu t&uacute;, Thầy thuốc Nh&acirc;n d&acirc;n, Thầy thuốc Ưu t&uacute; đang c&ocirc;ng t&aacute;c hoặc nghỉ hưu tại Huế;<br />\n- Nguy&ecirc;n B&iacute; thư Đảng ủy, Hiệu trưởng, Ph&oacute; Hiệu trưởng c&aacute;c trường đại học th&agrave;nh vi&ecirc;n; nguy&ecirc;n trưởng, ph&oacute; trưởng c&aacute;c đơn vị thuộc, trực thuộc (đang c&ocirc;ng t&aacute;c hoặc nghỉ hưu tại Huế).</span></span></p>\n",
-      "location": "Hội trường Đại học Huế, số 01 Điện Biên Phủ, phường Thuận Hóa",
-      "host": "Quyền Giám đốc Đại học Huế",
-      "approved": "1",
-      "postdate": "2026-11-13 16:08:55",
-      "lang": "vn"
-    },
-    {
-      "id": "13223",
-      "sdate": "2026-11-18",
-      "stime": "14:00:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Họp thẩm định Quy chế tổ chức v&agrave; hoạt động của Trường Đại học Kinh tế, Đại học Huế</span></span></p>\n",
-      "stakeholder": "<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">* Đại học Huế:</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Theo Quyết định số&nbsp;</span></span><a href=\"https://qldh.hueuni.edu.vn/data/kyso/2026/11/QD_thanh_lap_Ban_Tham_dinh_Quy_che_TCHD_cua_Truong_DHKT111.pdf\" target=\"_blank\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">2046/QĐ-ĐHH</span></span></a><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\"> ng&agrave;y 06/11/2026 của Gi&aacute;m đốc Đại học Huế</span></span><span style=\"font-size:10.0pt\"><span style=\"background-color:white\"><span style=\"font-family:&quot;Verdana&quot;,&quot;sans-serif&quot;\"><span style=\"color:black\">.</span></span></span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">* Trường ĐHKT:</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Hiệu trưởng, c&aacute;c Ph&oacute; Hiệu trưởng;</span></span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Trưởng ph&ograve;ng TC-HC v&agrave; chuy&ecirc;n vi&ecirc;n Nguyễn Mạnh H&ugrave;ng</span></span></p>\n",
-      "location": "Phòng họp I.2 Đại học Huế, số 01 Điện Biên Phủ, phường Thuận Hóa",
-      "host": "Quyền Giám đốc Đại học Huế - Trưởng Ban Thẩm định",
-      "approved": "1",
-      "postdate": "2026-11-13 16:09:37",
-      "lang": "vn"
-    },
     {
       "id": "13224",
       "sdate": "2026-11-19",
@@ -572,7 +536,7 @@
       "sdate": "2026-12-04",
       "stime": "09:00:00",
       "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Họp triển khai tự đ&aacute;nh gi&aacute; CTĐT theo AUN-QA</span></span></p>\n",
-      "stakeholder": "<p style=\"margin-left:48px; text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Ph&oacute; Hiệu trưởng Phan Khoa Cương</span></span></span></span></p>\n\n<p style=\"margin-left:48px; text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Trưởng Ph&ograve;ng KT-BĐCLGD</span></span></span></span></p>\n\n<p style=\"margin-left:48px; text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- </span></span><strong><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">C&aacute;c nh&oacute;m chuy&ecirc;n tr&aacute;ch</span></span></strong><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"> TĐG CTĐT theo QĐ số <a href=\"/uploads/LichCongTac/11_2026/753_QD_DHKT.pdf\">753/QĐ-ĐHKT</a></span></span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- Tổ BĐCLGD</span></span></p>\n",
+      "stakeholder": "<p style=\"margin-left:48px; text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Ph&oacute; Hiệu trưởng Phan Khoa Cương</span></span></span></span></p>\n\n<p style=\"margin-left:48px; text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Trưởng Ph&ograve;ng KT-BĐCLGD</span></span></span></span></p>\n\n<p style=\"margin-left:48px; text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- </span></span><strong><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">C&aacute;c nh&oacute;m chuy&ecirc;n tr&aacute;ch</span></span></strong><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"> TĐG CTĐT theo QĐ số <a href=\"/uploads/LichCongTac/11_2026/753_QD_DHKT.pdf\">753/QĐ-ĐHKT</a>&nbsp;v&agrave; QĐ số <a href=\"uploads/LichCongTac/11_2026/895_QD_DHKT.pdf\">895/QĐ-ĐHKT</a></span></span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- Tổ BĐCLGD</span></span></p>\n",
       "location": "Phòng họp 3",
       "host": "Phó Hiệu trưởng Phan Khoa Cương",
       "approved": "1",

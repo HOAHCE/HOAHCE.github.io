@@ -1,20 +1,8 @@
 {
-  "updated": "2026-12-04T15:05:57Z",
-  "start": "2026-11-20",
-  "end": "2027-02-02",
+  "updated": "2026-12-05T08:05:32Z",
+  "start": "2026-11-21",
+  "end": "2027-02-03",
   "data": [
-    {
-      "id": "13228",
-      "sdate": "2026-11-20",
-      "stime": "08:30:00",
-      "content": "<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">8h30: Toạ đ&agrave;m Kỷ niệm Ng&agrave;y nh&agrave; gi&aacute;o Việt Nam 20/11</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">10h30: Li&ecirc;n hoan ch&agrave;o mừng ng&agrave;y nh&agrave; gi&aacute;o Việt Nam 20/11</span></span></span></span></p>\n",
-      "stakeholder": "<p style=\"margin-left:48px\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Đại biểu mời (C&oacute; giấy mời ri&ecirc;ng)</span></span></span></span></p>\n\n<p style=\"margin-left:48px\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">To&agrave;n thể CBVC, NLĐ</span></span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Ban tổ chức theo Quyết định số <a href=\"/uploads/LichCongTac/11_2026/829_QD_DHKT.pdf\">829/QĐ-ĐHKT</a></span></span></p>\n",
-      "location": "Hội trường Nhà hành chính",
-      "host": "Hiệu trưởng",
-      "approved": "1",
-      "postdate": "2026-11-13 16:29:37",
-      "lang": "vn"
-    },
     {
       "id": "13230",
       "sdate": "2026-11-21",
@@ -532,6 +520,18 @@
       "lang": "vn"
     },
     {
+      "id": "13277",
+      "sdate": "2026-12-07",
+      "stime": "14:00:00",
+      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Họp Ban soạn thảo Đ&ecirc;̀ án tự chủ của Trường Đại học Kinh t&ecirc;́, Đại học Hu&ecirc;́</span></span></p>\n",
+      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Ban soạn thảo theo Quyết định số <a href=\"/uploads/LichCongTac/12_2026/782_QD_DHKT (1).pdf\">782/QĐ-ĐHKT</a></span></span></p>\n",
+      "location": "Phòng họp 3",
+      "host": "Trưởng ban – Hiệu trưởng",
+      "approved": "1",
+      "postdate": "2026-12-04 16:37:12",
+      "lang": "vn"
+    },
+    {
       "id": "13276",
       "sdate": "2026-12-07",
       "stime": "15:30:00",
@@ -544,15 +544,15 @@
       "lang": "vn"
     },
     {
-      "id": "13277",
-      "sdate": "2026-12-08",
-      "stime": "14:00:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Họp Ban soạn thảo Đ&ecirc;̀ án tự chủ của Trường Đại học Kinh t&ecirc;́, Đại học Hu&ecirc;́</span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Ban soạn thảo theo Quyết định số <a href=\"/uploads/LichCongTac/12_2026/782_QD_DHKT (1).pdf\">782/QĐ-ĐHKT</a></span></span></p>\n",
+      "id": "13278",
+      "sdate": "2026-12-07",
+      "stime": "15:30:00",
+      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Họp r&agrave; so&aacute;t, điều chỉnh Quy định quản l&yacute; Quỹ tiền thưởng của Trường ĐHKT</span></span></p>\n",
+      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Ban r&agrave; so&aacute;t, điều chỉnh theo Quyết định số <a href=\"/uploads/LichCongTac/12_2026/899_QD_DHKT.pdf\">899/QĐ-ĐHKT</a></span></span></p>\n",
       "location": "Phòng họp 3",
       "host": "Trưởng ban – Hiệu trưởng",
       "approved": "1",
-      "postdate": "2026-12-04 16:37:12",
+      "postdate": "2026-12-04 16:38:46",
       "lang": "vn"
     },
     {
@@ -565,18 +565,6 @@
       "host": "Phó Giám đốc Trần Đăng Hòa, Chủ tịch Hội đồng ",
       "approved": "1",
       "postdate": "2026-12-04 21:31:30",
-      "lang": "vn"
-    },
-    {
-      "id": "13278",
-      "sdate": "2026-12-08",
-      "stime": "15:30:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Họp r&agrave; so&aacute;t, điều chỉnh Quy định quản l&yacute; Quỹ tiền thưởng của Trường ĐHKT</span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Ban r&agrave; so&aacute;t, điều chỉnh theo Quyết định số <a href=\"/uploads/LichCongTac/12_2026/899_QD_DHKT.pdf\">899/QĐ-ĐHKT</a></span></span></p>\n",
-      "location": "Phòng họp 3",
-      "host": "Trưởng ban – Hiệu trưởng",
-      "approved": "1",
-      "postdate": "2026-12-04 16:38:46",
       "lang": "vn"
     },
     {

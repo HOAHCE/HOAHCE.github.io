@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-06T18:00:44Z",
-  "start": "2026-11-22",
-  "end": "2027-02-04",
+  "updated": "2026-12-07T13:53:03Z",
+  "start": "2026-11-23",
+  "end": "2027-02-05",
   "data": [
     {
       "id": "13233",
@@ -690,9 +690,9 @@
     {
       "id": "13289",
       "sdate": "2026-12-11",
-      "stime": "15:30:00",
+      "stime": "15:00:00",
       "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Tư vấn du học - hướng nghiệp cho học sinh trường THPT Đồng Hới, tỉnh Quảng Trị</span></span></p>\n",
-      "stakeholder": "<p style=\"margin-left:48px\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Đại diện L&atilde;nh đạo v&agrave; học sinh trường THPT Đồng Hới</span></span></span></span></p>\n\n<p style=\"margin-left:48px\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Hiệu trưởng</span></span></span></span></p>\n\n<p style=\"margin-left:48px\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">ThS. Nguyễn Thị Ho&agrave;ng Oanh</span></span></span></span></p>\n\n<p style=\"margin-left:48px\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">ThS. Nguyễn Đức Phương</span></span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Đại diện L&atilde;nh đạo C&ocirc;ng ty TNHH Hiệp Ph&aacute;t</span></span></p>\n",
+      "stakeholder": "<p style=\"margin-left:48px\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Đại diện L&atilde;nh đạo v&agrave; học sinh trường THPT Đồng Hới</span></span></span></span></p>\n\n<p style=\"margin-left:48px\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Hiệu trưởng</span></span></span></span></p>\n\n<p style=\"margin-left:48px\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">ThS. Nguyễn Thị Ho&agrave;ng Oanh</span></span></span></span></p>\n\n<p style=\"margin-left:48px\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">ThS. Nguyễn Đức Phương</span></span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Đại diện L&atilde;nh đạo C&ocirc;ng ty TNHH Hiệp Ph&aacute;t</span></span></p>\n",
       "location": "Trường THPT Đồng Hới, tỉnh Quảng Trị",
       "host": "Hiệu trưởng",
       "approved": "1",
@@ -709,6 +709,30 @@
       "host": "Đại diện Ban Giám hiệu",
       "approved": "1",
       "postdate": "2026-12-04 17:12:19",
+      "lang": "vn"
+    },
+    {
+      "id": "13295",
+      "sdate": "2026-12-12",
+      "stime": "09:00:00",
+      "content": "<p>Tư vấn du học - hướng nghiệp cho học sinh&nbsp;Trường THPT Đ&agrave;o Duy Từ,&nbsp;tỉnh Quảng Trị</p>\n",
+      "stakeholder": "<p>- Đại diện L&atilde;nh đạo v&agrave; học sinh Trường THPT Đ&agrave;o Duy Từ&nbsp;</p>\n\n<p>- Hiệu trưởng</p>\n\n<p>- ThS. Nguyễn Thị Ho&agrave;ng Oanh</p>\n\n<p>- ThS. Nguyễn Đức Phương</p>\n\n<p>- Đại diện L&atilde;nh đạo C&ocirc;ng ty TNHH Hiệp Ph&aacute;t</p>\n",
+      "location": "Trường THPT Đào Duy Từ, tỉnh Quảng Trị",
+      "host": "Hiệu trưởng",
+      "approved": "1",
+      "postdate": "2026-12-07 08:10:43",
+      "lang": "vn"
+    },
+    {
+      "id": "13294",
+      "sdate": "2026-12-12",
+      "stime": "14:00:00",
+      "content": "<p>Tư vấn du học - hướng nghiệp cho học sinh trường THPT Lệ Thuỷ, tỉnh Quảng Trị</p>\n",
+      "stakeholder": "<p>- Đại diện L&atilde;nh đạo v&agrave; học sinh trường THPT Lệ Thuỷ</p>\n\n<p>- Hiệu trưởng</p>\n\n<p>- ThS. Nguyễn Thị Ho&agrave;ng Oanh</p>\n\n<p>- ThS. Nguyễn Đức Phương</p>\n\n<p>- Đại diện L&atilde;nh đạo C&ocirc;ng ty TNHH Hiệp Ph&aacute;t</p>\n",
+      "location": "Trường THPT Lệ Thuỷ, tỉnh Quảng Trị",
+      "host": "Hiệu trưởng",
+      "approved": "1",
+      "postdate": "2026-12-07 08:08:19",
       "lang": "vn"
     },
     {

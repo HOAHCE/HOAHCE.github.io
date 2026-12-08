@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T04:29:54Z",
+  "updated": "2026-12-08T18:49:48Z",
   "start": "2026-11-24",
   "end": "2027-02-06",
   "data": [
@@ -520,18 +520,6 @@
       "lang": "vn"
     },
     {
-      "id": "13292",
-      "sdate": "2026-12-08",
-      "stime": "14:00:00",
-      "content": "<p>Họp r&agrave; so&aacute;t, ph&acirc;n loại v&agrave; sắp xếp ng&agrave;nh đ&agrave;o tạo của c&aacute;c đơn vị theo Th&ocirc;ng tư số 74/2026/TT-BGDĐT của Bộ Gi&aacute;o dục v&agrave; Đ&agrave;o tạo</p>\n",
-      "stakeholder": "<p>Đại học Huế:</p>\n\n<p>- Ph&oacute; Gi&aacute;m đốc Trần Đăng H&ograve;a</p>\n\n<p>- Ban Đ&agrave;o tạo v&agrave; C&ocirc;ng t&aacute;c sinh vi&ecirc;n: L&atilde;nh đạo v&agrave; chuy&ecirc;n vi&ecirc;n phụ tr&aacute;ch.</p>\n\n<p>* C&aacute;c trường đại học th&agrave;nh vi&ecirc;n; trường thuộc Đại học Huế:</p>\n\n<p>- Hiệu trưởng/ Ph&oacute; Hiệu trưởng Phụ tr&aacute;ch đ&agrave;o tạo;</p>\n\n<p>- Trưởng ph&ograve;ng Đ&agrave;o tạo v&agrave; HTNH</p>\n\n<p>* Khoa, ph&acirc;n hiệu thuộc Đại học Huế:</p>\n\n<p>- Trưởng khoa/ Ph&oacute; Gi&aacute;m đốc Ph&acirc;n hiệu;</p>\n\n<p>- Trưởng ph&ograve;ng đ&agrave;o tạo&nbsp;</p>\n",
-      "location": "Phòng họp I.2 Đại học Huế, số 01 Điện Biên Phủ, phường Thuận Hóa",
-      "host": "Phó Giám đốc Trần Đăng Hòa, Chủ tịch Hội đồng ",
-      "approved": "1",
-      "postdate": "2026-12-04 21:31:30",
-      "lang": "vn"
-    },
-    {
       "id": "13296",
       "sdate": "2026-12-08",
       "stime": "16:30:00",
@@ -644,11 +632,23 @@
       "sdate": "2026-12-10",
       "stime": "15:00:00",
       "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">K&yacute; kết bi&ecirc;n bản ghi nhớ hợp t&aacute;c với C&ocirc;ng ty TNHH Hiệp Ph&aacute;t</span></span></p>\n",
-      "stakeholder": "<p style=\"margin-left:48px\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Đại diện l&atilde;nh đạo C&ocirc;ng ty TNHH Hiệp Ph&aacute;t (4 người);</span></span></span></span></p>\n\n<p style=\"margin-left:48px\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Hiệu trưởng;</span></span></span></span></p>\n\n<p style=\"margin-left:48px\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Trưởng v&agrave; Ph&oacute; trưởng Ph&ograve;ng KH,CN &amp; HTQT;</span></span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Đại diện l&atilde;nh đạo c&aacute;c ph&ograve;ng:&nbsp; Đ&agrave;o tạo v&agrave; Hỗ trợ người học, Truyền th&ocirc;ng v&agrave; Tuyển sinh.</span></span></p>\n",
+      "stakeholder": "<p style=\"margin-left:48px\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Đại diện l&atilde;nh đạo C&ocirc;ng ty TNHH Hiệp Ph&aacute;t (4 người);</span></span></span></span></p>\n\n<p style=\"margin-left:48px\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Ph&oacute;&nbsp;</span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Hiệu trưởng B&ugrave;i Đức T&iacute;nh;</span></span></span></span></p>\n\n<p style=\"margin-left:48px\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Trưởng v&agrave; Ph&oacute; trưởng Ph&ograve;ng KH,CN &amp; HTQT;</span></span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Đại diện l&atilde;nh đạo c&aacute;c ph&ograve;ng:&nbsp; Đ&agrave;o tạo v&agrave; Hỗ trợ người học, Truyền th&ocirc;ng v&agrave; Tuyển sinh.</span></span></p>\n",
       "location": "Phòng họp 3",
-      "host": "Hiệu trưởng",
+      "host": "Phó Hiệu trưởng Bùi Đức Tính",
       "approved": "1",
       "postdate": "2026-12-04 17:11:09",
+      "lang": "vn"
+    },
+    {
+      "id": "13292",
+      "sdate": "2026-12-10",
+      "stime": "15:00:00",
+      "content": "<p>Họp r&agrave; so&aacute;t, ph&acirc;n loại v&agrave; sắp xếp ng&agrave;nh đ&agrave;o tạo của c&aacute;c đơn vị theo Th&ocirc;ng tư số 74/2026/TT-BGDĐT của Bộ Gi&aacute;o dục v&agrave; Đ&agrave;o tạo</p>\n",
+      "stakeholder": "<p>Đại học Huế:</p>\n\n<p>- Ph&oacute; Gi&aacute;m đốc Trần Đăng H&ograve;a</p>\n\n<p>- Ban Đ&agrave;o tạo v&agrave; C&ocirc;ng t&aacute;c sinh vi&ecirc;n: L&atilde;nh đạo v&agrave; chuy&ecirc;n vi&ecirc;n phụ tr&aacute;ch.</p>\n\n<p>* C&aacute;c trường đại học th&agrave;nh vi&ecirc;n; trường thuộc Đại học Huế:</p>\n\n<p>- Hiệu trưởng/ Ph&oacute; Hiệu trưởng Phụ tr&aacute;ch đ&agrave;o tạo;</p>\n\n<p>- Trưởng ph&ograve;ng Đ&agrave;o tạo v&agrave; HTNH</p>\n\n<p>* Khoa, ph&acirc;n hiệu thuộc Đại học Huế:</p>\n\n<p>- Trưởng khoa/ Ph&oacute; Gi&aacute;m đốc Ph&acirc;n hiệu;</p>\n\n<p>- Trưởng ph&ograve;ng đ&agrave;o tạo&nbsp;</p>\n",
+      "location": "Phòng họp I.2 Đại học Huế, số 01 Điện Biên Phủ, phường Thuận Hóa",
+      "host": "Phó Giám đốc Trần Đăng Hòa, Chủ tịch Hội đồng ",
+      "approved": "1",
+      "postdate": "2026-12-04 21:31:30",
       "lang": "vn"
     },
     {

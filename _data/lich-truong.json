@@ -1,32 +1,8 @@
 {
-  "updated": "2026-12-07T13:53:03Z",
-  "start": "2026-11-23",
-  "end": "2027-02-05",
+  "updated": "2026-12-08T04:29:54Z",
+  "start": "2026-11-24",
+  "end": "2027-02-06",
   "data": [
-    {
-      "id": "13233",
-      "sdate": "2026-11-23",
-      "stime": "08:00:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Hội &yacute; Ban Gi&aacute;m hiệu v&agrave; Trưởng ph&ograve;ng TC-HC</span></span></p>\n",
-      "stakeholder": "<p style=\"margin-left:48px; text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Ban Gi&aacute;m hiệu</span></span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- Trưởng ph&ograve;ng TC-HC</span></span></p>\n",
-      "location": "Phòng họp 1",
-      "host": "Hiệu trưởng",
-      "approved": "1",
-      "postdate": "2026-11-20 16:57:32",
-      "lang": "vn"
-    },
-    {
-      "id": "13234",
-      "sdate": "2026-11-23",
-      "stime": "09:30:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Họp Ban tổ chức H&ocirc;̣i nghị vi&ecirc;n chức, người lao đ&ocirc;̣ng năm học 2026-2027</span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Ban tổ chức theo Quyết định số <a href=\"uploads/LichCongTac/11_2026/832_QD_DHKT.pdf\">832/QĐ-ĐHKT</a></span></span></p>\n",
-      "location": "Phòng họp 1",
-      "host": "Hiệu trưởng",
-      "approved": "1",
-      "postdate": "2026-11-20 17:00:48",
-      "lang": "vn"
-    },
     {
       "id": "13236",
       "sdate": "2026-11-24",
@@ -556,6 +532,18 @@
       "lang": "vn"
     },
     {
+      "id": "13296",
+      "sdate": "2026-12-08",
+      "stime": "16:30:00",
+      "content": "<p>Họp r&agrave; so&aacute;t, điều chỉnh Quy định quản l&yacute; Quỹ tiền thưởng của Trường ĐHKT (lần 2)</p>\n",
+      "stakeholder": "<p>Ban r&agrave; so&aacute;t, điều chỉnh theo Quyết định số <a href=\"https://hce.edu.vn/uploads/LichCongTac/12_2026/899_QD_DHKT.pdf\">899/QĐ-ĐHKT</a></p>\n",
+      "location": "Phòng họp 3",
+      "host": "Trưởng ban – Hiệu trưởng",
+      "approved": "1",
+      "postdate": "2026-12-08 10:23:14",
+      "lang": "vn"
+    },
+    {
       "id": "13293",
       "sdate": "2026-12-08",
       "stime": "17:00:00",
@@ -616,18 +604,6 @@
       "lang": "vn"
     },
     {
-      "id": "13283",
-      "sdate": "2026-12-09",
-      "stime": "16:00:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Họp Hội đồng x&eacute;t TCXH, HTCPHT, HTHT cho sinh vi&ecirc;n hệ ch&iacute;nh quy học kỳ 1 năm học 2026-2027</span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Th&agrave;nh vi&ecirc;n Hội đồng theo<a href=\"/uploads/LichCongTac/12_2026/904_QD_DHKT.pdf\"> Quyết định</a></span></span></p>\n",
-      "location": "Phòng họp 3",
-      "host": "Chủ tịch Hội đồng – Phó Hiệu trưởng Phan Thanh Hoàn",
-      "approved": "1",
-      "postdate": "2026-12-04 17:09:14",
-      "lang": "vn"
-    },
-    {
       "id": "13284",
       "sdate": "2026-12-10",
       "stime": "08:00:00",
@@ -685,6 +661,18 @@
       "host": "Hiệu trưởng",
       "approved": "1",
       "postdate": "2026-12-04 17:11:33",
+      "lang": "vn"
+    },
+    {
+      "id": "13283",
+      "sdate": "2026-12-11",
+      "stime": "14:30:00",
+      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Họp Hội đồng x&eacute;t TCXH, HTCPHT, HTHT cho sinh vi&ecirc;n hệ ch&iacute;nh quy học kỳ 1 năm học 2026-2027</span></span></p>\n",
+      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Th&agrave;nh vi&ecirc;n Hội đồng theo<a href=\"/uploads/LichCongTac/12_2026/904_QD_DHKT.pdf\"> Quyết định</a></span></span></p>\n",
+      "location": "Phòng họp 3",
+      "host": "Chủ tịch Hội đồng – Phó Hiệu trưởng Phan Thanh Hoàn",
+      "approved": "1",
+      "postdate": "2026-12-04 17:09:14",
       "lang": "vn"
     },
     {

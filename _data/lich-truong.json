@@ -1,20 +1,8 @@
 {
-  "updated": "2026-12-08T18:49:48Z",
-  "start": "2026-11-24",
-  "end": "2027-02-06",
+  "updated": "2026-12-09T05:56:11Z",
+  "start": "2026-11-25",
+  "end": "2027-02-07",
   "data": [
-    {
-      "id": "13236",
-      "sdate": "2026-11-24",
-      "stime": "07:00:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Nghỉ&nbsp;Ng&agrave;y Văn h&oacute;a Việt Nam 24/11</span></span></p>\n",
-      "stakeholder": "<p>*</p>\n",
-      "location": "*",
-      "host": "*",
-      "approved": "1",
-      "postdate": "2026-11-20 17:06:53",
-      "lang": "vn"
-    },
     {
       "id": "13237",
       "sdate": "2026-11-25",
@@ -661,6 +649,18 @@
       "host": "Hiệu trưởng",
       "approved": "1",
       "postdate": "2026-12-04 17:11:33",
+      "lang": "vn"
+    },
+    {
+      "id": "13297",
+      "sdate": "2026-12-11",
+      "stime": "14:00:00",
+      "content": "<p>Tư vấn du học - hướng nghiệp cho học sinh trường THPT V&otilde; Nguy&ecirc;n Gi&aacute;p, tỉnh Quảng Trị</p>\n",
+      "stakeholder": "<p>- Đại diện L&atilde;nh đạo v&agrave; học sinh trường THPT V&otilde; Nguy&ecirc;n Gi&aacute;p</p>\n\n<p>- Hiệu trưởng</p>\n\n<p>- ThS. Nguyễn Thị Ho&agrave;ng Oanh</p>\n\n<p>- ThS. Nguyễn Đức Phương</p>\n\n<p>- Đại diện L&atilde;nh đạo C&ocirc;ng ty TNHH Hiệp Ph&aacute;t</p>\n",
+      "location": "Trường THPT Võ Nguyên Giáp",
+      "host": "Hiệu trưởng, tỉnh Quảng Trị",
+      "approved": "1",
+      "postdate": "2026-12-09 10:45:42",
       "lang": "vn"
     },
     {

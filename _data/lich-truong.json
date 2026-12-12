@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T02:38:24Z",
+  "updated": "2026-12-12T18:35:59Z",
   "start": "2026-11-28",
   "end": "2027-02-10",
   "data": [
@@ -652,6 +652,18 @@
       "lang": "vn"
     },
     {
+      "id": "13313",
+      "sdate": "2026-12-15",
+      "stime": "14:00:00",
+      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Họp b&igrave;nh x&eacute;t danh hiệu thi đua, h&igrave;nh thức khen thưởng năm học 2025-2026</span></span></p>\n",
+      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Hội đồng TĐKT v&agrave; Tổ gi&uacute;p việc theo Quyết định số<a href=\"/uploads/LichCongTac/12_2026/886_QD_DHKT.pdf\"> 886/QĐ-ĐHKT</a></span></span></p>\n",
+      "location": "Phòng họp 3",
+      "host": "Chủ tịch HĐ- Hiệu trưởng",
+      "approved": "1",
+      "postdate": "2026-12-11 17:43:55",
+      "lang": "vn"
+    },
+    {
       "id": "13307",
       "sdate": "2026-12-16",
       "stime": "08:00:00",
@@ -688,21 +700,9 @@
       "lang": "vn"
     },
     {
-      "id": "13313",
-      "sdate": "2026-12-16",
-      "stime": "14:30:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Họp b&igrave;nh x&eacute;t danh hiệu thi đua, h&igrave;nh thức khen thưởng năm học 2025-2026</span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Hội đồng TĐKT v&agrave; Tổ gi&uacute;p việc theo Quyết định số<a href=\"/uploads/LichCongTac/12_2026/886_QD_DHKT.pdf\"> 886/QĐ-ĐHKT</a></span></span></p>\n",
-      "location": "Phòng họp 3",
-      "host": "Chủ tịch HĐ- Hiệu trưởng",
-      "approved": "1",
-      "postdate": "2026-12-11 17:43:55",
-      "lang": "vn"
-    },
-    {
       "id": "13314",
       "sdate": "2026-12-16",
-      "stime": "16:00:00",
+      "stime": "15:30:00",
       "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Họp r&agrave; so&aacute;t, điều chỉnh Quy định quản l&yacute; Quỹ tiền thưởng của Trường ĐHKT (lần 3)</span></span></p>\n",
       "stakeholder": "<p style=\"margin-left:48px\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Thủ trưởng c&aacute;c đơn vị thuộc Trường </span></span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Ban r&agrave; so&aacute;t, điều chỉnh theo Quyết định số </span></span><span style=\"font-size:11.0pt\"><span style=\"font-family:&quot;Calibri&quot;,&quot;sans-serif&quot;\"><a href=\"https://hce.edu.vn/uploads/LichCongTac/12_2026/899_QD_DHKT.pdf\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">899/QĐ-ĐHKT</span></span></a></span></span></p>\n",
       "location": "Phòng họp 3",

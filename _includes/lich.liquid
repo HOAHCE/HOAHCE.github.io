@@ -24,6 +24,7 @@
     --src-t: #2f6fd0;
     --src-g: #c0306f;
     --src-p: #6d4fc2;
+    --src-c: #b55400;
     --st-todo: #5b6470;
     --st-todo-bg: #eceef1;
     --st-doing: #8a5200;
@@ -42,6 +43,7 @@
     --src-t: #7fb3ff;
     --src-g: #ff8fb1;
     --src-p: #b7a2f5;
+    --src-c: #f2a65a;
     --st-todo: #b8bec6;
     --st-todo-bg: #262a2f;
     --st-doing: #f2bb55;
@@ -154,6 +156,29 @@
   }
   .lich .due-mark::before { content: "◆"; font-size: 0.6rem; margin-top: 0.25rem; }
   .lich .due-mark.ok { color: var(--lk-ink); border-color: var(--lk-muted); }
+  .lich .ck-mark {
+    display: flex; gap: 0.4rem; align-items: flex-start; font-size: 0.78rem; font-weight: 600; color: var(--src-c);
+    border: 1px solid var(--src-c); border-left-width: 4px; border-radius: 6px; padding: 0.3rem 0.5rem; background: var(--lk-bg); overflow-wrap: anywhere;
+  }
+  .lich .ck-mark.past { opacity: 0.55; }
+
+  .lich .ck-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.4rem; }
+  .lich .ck {
+    display: grid; grid-template-columns: 6.2rem 5.5rem minmax(0, 1fr) auto; gap: 0.3rem 0.8rem; align-items: baseline;
+    border: 1px solid var(--lk-line); border-left: 4px solid var(--src-c); border-radius: 6px; padding: 0.4rem 0.7rem;
+  }
+  .lich .ck time { font-weight: 650; font-variant-numeric: tabular-nums; }
+  .lich .ck-kind { font-size: 0.7rem; font-weight: 650; color: var(--src-c); letter-spacing: 0.04em; text-transform: uppercase; }
+  .lich .ck-title { font-weight: 600; overflow-wrap: anywhere; }
+  .lich .ck-left { font-size: 0.75rem; font-weight: 600; border-radius: 4px; padding: 0.05rem 0.45rem; background: var(--st-todo-bg); color: var(--st-todo); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .lich .ck-left:empty { display: none; }
+  .lich .ck-left.soon { background: var(--st-doing-bg); color: var(--st-doing); }
+  .lich .ck.past { opacity: 0.55; }
+  .lich .ck.past .ck-title { text-decoration: line-through; }
+  @media (max-width: 640px) {
+    .lich .ck { grid-template-columns: auto minmax(0, 1fr); }
+    .lich .ck-title { grid-column: 1 / -1; }
+  }
 
   .lich .panel { border: 1px solid var(--lk-line); border-radius: 10px; padding: 0.9rem; display: flex; flex-direction: column; gap: 0.8rem; min-width: 0; }
   .lich .panel-head { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; justify-content: space-between; align-items: center; }
@@ -218,6 +243,36 @@
   <section id="notices" style="display:flex;flex-direction:column;gap:0.5rem" aria-live="polite"></section>
 
   <section class="summary" id="summary" aria-label="Summary"></section>
+{% endraw %}
+  {%- comment -%}
+    Mốc công khai: đọc từ _data/lich-cong-khai.yml (cách thêm mốc ghi ở đầu tệp đó).
+    Danh sách được dựng sẵn lúc build nên vẫn xem được khi trình duyệt tắt JavaScript;
+    script bên dưới chỉ thêm "còn N ngày", làm mờ mốc đã qua và đưa mốc vào bảng tuần.
+  {%- endcomment -%}
+  {%- assign ck_vi = true -%}
+  {%- if page.lang == 'en' -%}{%- assign ck_vi = false -%}{%- endif -%}
+  {%- assign ck_items = site.data['lich-cong-khai'] | sort: 'date' -%}
+  {%- if ck_items and ck_items.size > 0 %}
+  <section class="panel" id="moc-cong-khai" aria-labelledby="h-public">
+    <div class="panel-head">
+      <h2 id="h-public">{% if ck_vi %}Mốc công khai{% else %}Public milestones{% endif %}</h2>
+      <span class="hint">{% if ck_vi %}Hạn nộp, hội thảo và các mốc công việc tôi công bố.{% else %}Deadlines, conferences and other work milestones I share publicly.{% endif %}</span>
+    </div>
+    <ol class="ck-list">
+      {%- for m in ck_items %}
+      {%- capture ck_title -%}{% if ck_vi or m.title_en == nil or m.title_en == '' %}{{ m.title }}{% else %}{{ m.title_en }}{% endif %}{%- endcapture -%}
+      {%- capture ck_kind -%}{% if m.kind == 'event' %}{% if ck_vi %}Sự kiện{% else %}Event{% endif %}{% else %}{% if ck_vi %}Hạn{% else %}Deadline{% endif %}{% endif %}{%- endcapture %}
+      <li class="ck" data-date="{{ m.date | date: '%Y-%m-%d' }}" data-kind="{{ ck_kind | escape }}" data-title="{{ ck_title | strip | escape }}">
+        <time datetime="{{ m.date | date: '%Y-%m-%d' }}">{{ m.date | date: '%d/%m/%Y' }}</time>
+        <span class="ck-kind">{{ ck_kind }}</span>
+        <span class="ck-title">{{ ck_title | strip | escape }}</span>
+        <span class="ck-left"></span>
+      </li>
+      {%- endfor %}
+    </ol>
+  </section>
+  {%- endif %}
+{% raw %}
 
   <section aria-labelledby="h-week" style="display:flex;flex-direction:column;gap:0.6rem">
     <div class="bar">
@@ -321,6 +376,7 @@
       signOutBtn: 'Đăng xuất', forgetRevoke: 'Quên thiết bị này và thu hồi quyền',
       confirmDelEv: 'Xoá lịch cá nhân này?', confirmDelTask: 'Xoá việc này?', confirmImport: 'Thay toàn bộ dữ liệu cá nhân trên trình duyệt này bằng nội dung tệp?',
       badFile: 'Tệp không đúng định dạng của trang này.', tags: 'Giảng dạy|Nghiên cứu|Hành chính|Cá nhân',
+      ckLeft: 'Còn {0} ngày', ckToday: 'Hôm nay', ckTomorrow: 'Ngày mai', ckPast: 'Đã qua',
       badResp: 'Phản hồi không đúng định dạng', savedCopy: 'bản lưu', gisFail: 'Không tải được thư viện đăng nhập Google', googleErr: 'Google trả về lỗi {0}'
     },
     en: {
@@ -356,6 +412,7 @@
       signOutBtn: 'Sign out', forgetRevoke: 'Forget this device and revoke access',
       confirmDelEv: 'Delete this personal event?', confirmDelTask: 'Delete this task?', confirmImport: 'Replace all personal data in this browser with the contents of the file?',
       badFile: 'The file is not in this page’s format.', tags: 'Teaching|Research|Admin|Personal',
+      ckLeft: '{0} days left', ckToday: 'Today', ckTomorrow: 'Tomorrow', ckPast: 'Past',
       badResp: 'Unexpected response format', savedCopy: 'saved copy', gisFail: 'Could not load the Google sign-in library', googleErr: 'Google returned error {0}'
     }
   };
@@ -444,6 +501,20 @@
   function weekKey() { return ymd(weekStart); }
   function weekDays() { var a = []; for (var i = 0; i < 7; i++) a.push(ymd(addDays(weekStart, i))); return a; }
   function today() { return ymd(new Date()); }
+
+  // ---------- Mốc công khai (dựng sẵn từ _data/lich-cong-khai.yml) ----------
+  var ckEls = Array.prototype.slice.call(document.querySelectorAll('#moc-cong-khai .ck'));
+  var CK = ckEls.map(function (li) { return { day: li.dataset.date, kind: li.dataset.kind, title: li.dataset.title, el: li }; })
+    .filter(function (m) { return /^\d{4}-\d{2}-\d{2}$/.test(m.day); });
+  function renderPublic() {
+    var t0 = today();
+    CK.forEach(function (m) {
+      var n = diff(t0, m.day), left = m.el.querySelector('.ck-left');
+      m.el.classList.toggle('past', n < 0);
+      left.className = 'ck-left' + (n >= 0 && n <= 7 ? ' soon' : '');
+      left.textContent = n < 0 ? tr('ckPast') : n === 0 ? tr('ckToday') : n === 1 ? tr('ckTomorrow') : tr('ckLeft', n);
+    });
+  }
 
   // ---------- Lịch của Trường ----------
   function htmlText(s) {
@@ -805,7 +876,9 @@
     $('week').innerHTML = weekDays().map(function (d) {
       var list = evs.filter(function (e) { return e.day === d; }).sort(function (a, b) { return sortKey(a) < sortKey(b) ? -1 : sortKey(a) > sortKey(b) ? 1 : 0; });
       var dues = store.tasks.filter(function (t) { return t.due === d && t.st !== 'done'; });
-      var body = dues.map(function (t) {
+      var body = CK.filter(function (m) { return m.day === d; }).map(function (m) {
+        return '<div class="ck-mark' + (m.day < t0 ? ' past' : '') + '">' + esc(m.kind + ': ' + m.title) + '</div>';
+      }).join('') + dues.map(function (t) {
         return '<div class="due-mark' + (t.due >= t0 ? ' ok' : '') + '">' + esc(tr('dueMark', t.title)) + '</div>';
       }).join('') + list.map(evCard).join('');
       if (!body) body = '<p class="empty">' + (school.status === 'loading' && store.prefs.src.t ? tr('loading') : tr('empty')) + '</p>';
@@ -846,7 +919,7 @@
   }
 
   function render() {
-    renderBar(); renderNotices(); renderSummary(); renderWeek(); renderLanes(); renderGoogleSetup();
+    renderBar(); renderNotices(); renderSummary(); renderPublic(); renderWeek(); renderLanes(); renderGoogleSetup();
     var note = $('week-note');
     if (document.activeElement !== note) note.value = store.notes[weekKey()] || '';
   }

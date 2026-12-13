@@ -1,0 +1,41 @@
+# Mốc công khai trên trang Lịch làm việc (/vi/lich/ và /schedule/), khối "Mốc công khai".
+# Repo và trang đều công khai: ai cũng xem được, chỉ ghi những việc muốn công bố.
+#
+# Thêm một mốc: chép một khối "- date: ..." bên dưới rồi sửa bốn dòng:
+#   date:     ngày, dạng "NĂM-THÁNG-NGÀY", đặt trong ngoặc kép, ví dụ "2026-12-30"
+#   kind:     deadline (hạn) hoặc event (sự kiện, hội thảo…)
+#   title:    tên mốc bằng tiếng Việt, hiện trên /vi/lich/ (giữ nguyên lời của tác giả)
+#   title_en: tên mốc bằng tiếng Anh, hiện trên /schedule/ (bỏ trống thì dùng tên tiếng Việt)
+# Thứ tự trong tệp không quan trọng: trang tự xếp theo ngày, mốc đã qua tự mờ đi và
+# mốc cũng hiện trong bảng tuần. Bỏ một mốc: xoá cả khối của nó.
+# Đẩy lên main, khoảng 2 phút sau trang cập nhật (xem HUONG-DAN.md, mục 11).
+
+- date: "2026-12-19"
+  kind: deadline
+  title: Hạn nộp lại phản biện bài báo PeerJ
+  title_en: PeerJ paper revision resubmission deadline
+
+- date: "2026-12-25"
+  kind: deadline
+  title: Hạn thông báo hội thảo TAIMMA
+  title_en: TAIMMA conference notification deadline
+
+- date: "2026-12-30"
+  kind: deadline
+  title: Hạn thông báo hội thảo ICCIES
+  title_en: ICCIES conference notification deadline
+
+- date: "2026-12-30"
+  kind: event
+  title: Ngày hội thảo DEFI
+  title_en: DEFI conference day
+
+- date: "2026-12-30"
+  kind: deadline
+  title: Hạn nộp lại phản biện bài báo Q4
+  title_en: Q4 journal paper revision resubmission deadline
+
+- date: "2026-12-30"
+  kind: deadline
+  title: Hạn nộp báo cáo đề tài cơ sở ĐH Khoa học và ĐHH
+  title_en: Institutional research project report deadline (University of Sciences and Hue University)

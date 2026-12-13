@@ -541,7 +541,7 @@ Người dùng tự nhập API key của họ, nên anh **không cần đặt ke
 
 ## 11. Lịch làm việc (`/lich/`)
 
-Trang gom ba nguồn lịch vào một bảng tuần, kèm danh sách việc cần làm theo hạn. Có hai bản:
+Trang gom ba nguồn lịch vào một bảng tuần, kèm danh sách việc cần làm theo hạn và các mốc công khai. Có hai bản:
 `/vi/lich/` (tiếng Việt, menu "Lịch làm việc") và `/schedule/` (tiếng Anh, menu "Schedule"). Cả hai dùng chung
 một giao diện ở `_includes/lich.liquid`; chuỗi chữ của hai ngôn ngữ nằm trong từ điển `I18N` ở đầu thẻ `<script>`
 của tệp này. Địa chỉ cũ `/lich/` tự chuyển sang `/vi/lich/`. Cấu hình (API, Client ID) ở khối `lich:` cuối `_config.yml`.
@@ -553,6 +553,22 @@ của tệp này. Địa chỉ cũ `/lich/` tự chuyển sang `/vi/lich/`. Cấ
 | Lịch cá nhân, việc cần làm, ghi chú, đánh dấu ★, trạng thái | Nhập trên trang | Trình duyệt đang dùng; có nút xuất/nhập JSON để sao lưu |
 
 Repo công khai nên dữ liệu cá nhân và lịch Google **không** được đưa vào repo.
+
+### Mốc công khai (`_data/lich-cong-khai.yml`)
+
+Khối **Mốc công khai** / **Public milestones** ở đầu trang Lịch (cả hai ngôn ngữ) đọc từ
+`_data/lich-cong-khai.yml`. Mốc cũng hiện trong bảng tuần, mốc đã qua tự mờ đi. Chỉ ghi những việc muốn công bố.
+
+Thêm một mốc: thêm một khối vào tệp rồi đẩy lên `main` (khoảng 2 phút sau trang cập nhật):
+
+```yaml
+- date: "2026-12-30"        # NĂM-THÁNG-NGÀY, trong ngoặc kép
+  kind: deadline            # deadline (hạn) hoặc event (sự kiện)
+  title: Ngày hội thảo DEFI # tiếng Việt, hiện trên /vi/lich/
+  title_en: DEFI conference day # tiếng Anh, hiện trên /schedule/
+```
+
+Thứ tự trong tệp không quan trọng, trang tự xếp theo ngày. Bỏ một mốc thì xoá cả khối của nó.
 
 ### Tạo OAuth Client ID cho Google Calendar (làm một lần)
 

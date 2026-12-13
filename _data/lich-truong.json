@@ -1,44 +1,8 @@
 {
-  "updated": "2026-12-12T18:35:59Z",
-  "start": "2026-11-28",
-  "end": "2027-02-10",
+  "updated": "2026-12-13T09:10:40Z",
+  "start": "2026-11-29",
+  "end": "2027-02-11",
   "data": [
-    {
-      "id": "13252",
-      "sdate": "2026-11-28",
-      "stime": "08:00:00",
-      "content": "<p>Lễ C&ocirc;ng bố Quyết định bổ nhiệm Gi&aacute;m đốc Đại học Huế</p>\n",
-      "stakeholder": "<p>* Bộ Gi&aacute;o dục v&agrave; Đ&agrave;o taọ:<br />\n- Bộ trưởng;<br />\n- Đại diện L&atilde;nh đạo Văn ph&ograve;ng, c&aacute;c cục, vụ.<br />\n* Bộ Y tế:<br />\n- Đại điện L&atilde;nh đạo Bộ;<br />\n- Đại diện L&atilde;nh đạo: Hội đồng Y khoa quốc gia; Cục KHCNĐT.<br />\n* C&aacute;c đại học, trường đại học, học viện:<br />\n- Đại diện l&atilde;nh đạo.<br />\n* C&aacute;c tỉnh/th&agrave;nh miền Trung:<br />\n- Đại diện l&atilde;nh đạo.<br />\n* Th&agrave;nh ủy, HĐND, UBND th&agrave;nh phố Huế:<br />\n- L&atilde;nh đạo Th&agrave;nh ủy, HĐND, UBND;<br />\n- Đại diện L&atilde;nh đạo c&aacute;c Sở, ban, ng&agrave;nh;<br />\n- Đại diện L&atilde;nh đạo c&aacute;c phường: Thuận H&oacute;a, Ph&uacute; Xu&acirc;n, An Cựu.<br />\n* C&ocirc;ng an th&agrave;nh phố Huế, Bệnh vi&ecirc;n Trung ương Huế:<br />\n- Đại diện l&atilde;nh đạo.<br />\n* Đại diện c&aacute;c tổ chức, đơn vị c&oacute; mối quan hệ với ĐHH.<br />\n* Đại học Huế:<br />\n- Ban Thường vụ Đảng ủy;<br />\n- Gi&aacute;m đốc; c&aacute;c Ph&oacute; Gi&aacute;m đốc;<br />\n- Nguy&ecirc;n Gi&aacute;m đốc; nguy&ecirc;n Ph&oacute; Gi&aacute;m đốc đang sinh sống tại Huế;<br />\n- L&atilde;nh đạo c&aacute;c văn ph&ograve;ng, ban chức năng;<br />\n- Chủ tịch C&ocirc;ng đo&agrave;n; Chủ tịch Hội Cựu chiến binh; B&iacute; thư Đo&agrave;n Thanh ni&ecirc;n; Chủ tịch Hội Sinh vi&ecirc;n.<br />\n* C&aacute;c trường đại học th&agrave;nh vi&ecirc;n, đơn vị trực thuộc v&agrave; thuộc Đại học Huế:<br />\n- B&iacute; thư Đảng ủy, Hiệu trưởng, Ph&oacute; B&iacute; thư Đảng ủy, Ph&oacute; Hiệu trưởng;<br />\n- Trưởng, ph&oacute; c&aacute;c đơn vị trực thuộc, đơn vị thuộc ĐHH;<br />\n- C&aacute;c Gi&aacute;o sư, Ph&oacute; Gi&aacute;o sư;<br />\n- Ban Gi&aacute;m đốc Bệnh viện Trường Đại học Y - Dược.</p>\n",
-      "location": "Hội trường Đại học Huế, số 01 Điện Biên Phủ, phường Thuận Hóa",
-      "host": "Trưởng Ban Tổ chức Lễ ",
-      "approved": "1",
-      "postdate": "2026-11-23 21:44:11",
-      "lang": "vn"
-    },
-    {
-      "id": "13253",
-      "sdate": "2026-11-28",
-      "stime": "09:00:00",
-      "content": "<p>Bộ trưởng Bộ Gi&aacute;o dục v&agrave; Đ&agrave;o tạo&nbsp;l&agrave;m việc với Đại học Huế</p>\n",
-      "stakeholder": "<p>* Bộ Gi&aacute;o dục v&agrave; Đ&agrave;o taọ:<br />\n- Bộ trưởng;<br />\n- Đại diện L&atilde;nh đạo Văn ph&ograve;ng, c&aacute;c cục, vụ.<br />\n* Th&agrave;nh ủy, UBND th&agrave;nh phố Huế:<br />\n- Đại diện L&atilde;nh đạo Th&agrave;nh ủy, UBND.<br />\n* Đại học Huế:<br />\n- Gi&aacute;m đốc; c&aacute;c Ph&oacute; Gi&aacute;m đốc;<br />\n- Nguy&ecirc;n Gi&aacute;m đốc đang sinh sống tại Huế;<br />\n- Ch&aacute;nh Văn ph&ograve;ng ĐĐT, Trưởng ban chức năng;<br />\n- Văn ph&ograve;ng ĐHH: L&atilde;nh đạo Văn ph&ograve;ng.<br />\n* C&aacute;c trường đại học th&agrave;nh vi&ecirc;n, đơn vị trực thuộc v&agrave; thuộc Đại học Huế:<br />\n- Trưởng đơn vị.</p>\n",
-      "location": "Hội trường Đại học Huế, số 03 Lê Lợi, phường Thuận Hóa",
-      "host": "Bộ trưởng Bộ Giáo dục và Đào tạo",
-      "approved": "1",
-      "postdate": "2026-11-23 21:45:47",
-      "lang": "vn"
-    },
-    {
-      "id": "13246",
-      "sdate": "2026-11-28",
-      "stime": "17:00:00",
-      "content": "<p><span style=\"font-size:14.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Khoa Kinh tế ch&iacute;nh trị tổ chức Tổng kết năm học 2025 - 2026 v&agrave; Đối thoại sinh vi&ecirc;n năm học 2026 -2027</span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Calibri&quot;,sans-serif\"><span style=\"background-color:#ffffff\">- Đại diện Ban gi&aacute;m hiệu (Ph&oacute; Hiệu trưởng Phan Khoa Cương)</span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Calibri&quot;,sans-serif\"><span style=\"background-color:#ffffff\">- Đại biểu mời</span><br />\n- Đại diện </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">L&atilde;nh đạo</span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Calibri&quot;,sans-serif\"> c&aacute;c Ph&ograve;ng chức năng, Trung t&acirc;m thuộc Trường<br />\n- Đại diện Đo&agrave;n Thanh ni&ecirc;n, Hội Sinh vi&ecirc;n<br />\n- To&agrave;n thể CBGV v&agrave; Sinh vi&ecirc;n c&aacute;c lớp thuộc Khoa</span></span></p>\n",
-      "location": "Hội trường, tầng 5, Toà nhà Không gian Kết nối",
-      "host": "Trưởng khoa KTCT",
-      "approved": "1",
-      "postdate": "2026-11-20 17:21:12",
-      "lang": "vn"
-    },
     {
       "id": "13251",
       "sdate": "2026-11-29",
@@ -644,23 +608,11 @@
       "sdate": "2026-12-15",
       "stime": "14:00:00",
       "content": "<p><span style=\"font-size:14.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">L&agrave;m việc với Học viện N&ocirc;ng nghiệp Việt Nam</span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:14.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Đại diện Học viện N&ocirc;ng nghiệp Việt Nam</span></span></span></span></p>\n\n<p><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:14.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Hiệu trưởng</span></span></span></span></p>\n\n<p><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:14.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:14.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Ph&oacute; Hiệu trưởng</span></span><span style=\"font-size:14.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\"> B&ugrave;i Đức T&iacute;nh</span></span></span></span></p>\n\n<p><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:14.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Trưởng hoặc Ph&oacute; Trưởng Ph&ograve;ng Khoa học, C&ocirc;ng nghệ &amp; Hợp t&aacute;c quốc tế</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:14.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Đại diện l&atilde;nh đạo Khoa KT&amp;PT</span></span></span></span></p>\n\n<p><span style=\"font-size:14.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:14.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">&nbsp;Đại diện l&atilde;nh đạo Ph&ograve;ng ĐT&amp;HTNH.</span></span></p>\n",
+      "stakeholder": "<p><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:14.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Đại diện Học viện N&ocirc;ng nghiệp Việt Nam</span></span></span></span></p>\n\n<p><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:14.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Hiệu trưởng</span></span></span></span></p>\n\n<p><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:14.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:14.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Ph&oacute; Hiệu trưởng</span></span><span style=\"font-size:14.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\"> B&ugrave;i Đức T&iacute;nh</span></span></span></span></p>\n\n<p><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:14.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Trưởng hoặc Ph&oacute; Trưởng Ph&ograve;ng Khoa học, C&ocirc;ng nghệ &amp; Hợp t&aacute;c quốc tế</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:14.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Đại diện l&atilde;nh đạo c&aacute;c Khoa</span></span></span></span></p>\n\n<p><span style=\"font-size:14.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:14.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">&nbsp;Đại diện l&atilde;nh đạo Ph&ograve;ng ĐT&amp;HTNH.</span></span></p>\n",
       "location": "Phòng họp 3",
       "host": "Hiệu trưởng",
       "approved": "1",
       "postdate": "2026-12-11 17:39:25",
-      "lang": "vn"
-    },
-    {
-      "id": "13313",
-      "sdate": "2026-12-15",
-      "stime": "14:00:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Họp b&igrave;nh x&eacute;t danh hiệu thi đua, h&igrave;nh thức khen thưởng năm học 2025-2026</span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Hội đồng TĐKT v&agrave; Tổ gi&uacute;p việc theo Quyết định số<a href=\"/uploads/LichCongTac/12_2026/886_QD_DHKT.pdf\"> 886/QĐ-ĐHKT</a></span></span></p>\n",
-      "location": "Phòng họp 3",
-      "host": "Chủ tịch HĐ- Hiệu trưởng",
-      "approved": "1",
-      "postdate": "2026-12-11 17:43:55",
       "lang": "vn"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T01:09:46Z",
+  "updated": "2026-12-14T19:43:04Z",
   "start": "2026-11-30",
   "end": "2027-02-12",
   "data": [
@@ -631,7 +631,7 @@
       "id": "13309",
       "sdate": "2026-12-16",
       "stime": "13:30:00",
-      "content": "<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Đơn vị thiết kế lễ phục tốt nghiệp</span></span> <span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">tr&igrave;nh b&agrave;y</span></span> <span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">hương &aacute;n thiết kế v&agrave;</span></span> <span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">nhận g&oacute;p &yacute;</span></span></span></span></p>\n",
+      "content": "<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Đơn vị thiết kế lễ phục tốt nghiệp</span></span> <span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">tr&igrave;nh b&agrave;y</span></span>&nbsp;p<span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">hương &aacute;n thiết kế v&agrave;</span></span> <span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">nhận g&oacute;p &yacute;</span></span></span></span></p>\n",
       "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Đơn vị thiết kế<br />\n- Ban Gi&aacute;m hiệu<br />\n- Đại diện l&atilde;nh đạo </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">c&aacute;c </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Ph&ograve;ng: TT&amp;TS, TC</span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">-</span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">HC, KH-TC, ĐT&amp;HTNH</span></span></p>\n",
       "location": "Phòng họp 3",
       "host": "Hiệu trưởng",
@@ -677,26 +677,14 @@
     },
     {
       "id": "13312",
-      "sdate": "2026-12-17",
-      "stime": "09:30:00",
+      "sdate": "2026-12-18",
+      "stime": "08:00:00",
       "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Hội đồng đ&aacute;nh gi&aacute; Tiểu luận tổng quan tiến sĩ cho NCS Nguyễn Đ&igrave;nh Phương</span></span></p>\n",
       "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Th&agrave;nh vi&ecirc;n Hội đồng theo Quyết định số <a href=\"/uploads/LichCongTac/12_2026/916_QD_DHKT.pdf\">916/QĐ-ĐHKT </a></span></span></p>\n",
       "location": "Phòng họp 2",
       "host": "Trưởng tiểu ban - Phó Hiệu trưởng Bùi Đức Tính",
       "approved": "1",
       "postdate": "2026-12-11 17:43:10",
-      "lang": "vn"
-    },
-    {
-      "id": "13315",
-      "sdate": "2026-12-18",
-      "stime": "08:00:00",
-      "content": "<p><span style=\"font-size:14.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Kiểm tra tiến độ thực hiện đề t&agrave;i KH&amp;CN cấp Đại học Huế năm 2026</span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:14.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Th&agrave;nh phần theo Quyết định</span></span> </span></span></p>\n\n<p><span style=\"font-size:14.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Chủ nhiệm đề t&agrave;i DHH2026</span></span></p>\n",
-      "location": "Phòng họp 3",
-      "host": "Phó Hiệu trưởng Bùi Đức Tính",
-      "approved": "1",
-      "postdate": "2026-12-11 17:44:49",
       "lang": "vn"
     },
     {
@@ -709,6 +697,18 @@
       "host": "Phó Giám đốc Bùi Văn Lợi, Trưởng ban",
       "approved": "1",
       "postdate": "2026-12-14 08:05:02",
+      "lang": "vn"
+    },
+    {
+      "id": "13315",
+      "sdate": "2026-12-18",
+      "stime": "09:30:00",
+      "content": "<p><span style=\"font-size:14.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Kiểm tra tiến độ thực hiện đề t&agrave;i KH&amp;CN cấp Đại học Huế năm 2026</span></span></p>\n",
+      "stakeholder": "<p><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:14.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Th&agrave;nh phần theo Quyết định số <a href=\"uploads/LichCongTac/12_2026/941_QD_DHKT.pdf\">941/QĐ-ĐHKT</a></span></span></span></span></p>\n\n<p><span style=\"font-size:14.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Chủ nhiệm đề t&agrave;i DHH2026</span></span></p>\n",
+      "location": "Phòng họp 3",
+      "host": "Phó Hiệu trưởng Bùi Đức Tính",
+      "approved": "1",
+      "postdate": "2026-12-11 17:44:49",
       "lang": "vn"
     },
     {
@@ -728,7 +728,7 @@
       "sdate": "2026-12-20",
       "stime": "07:30:00",
       "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Tập huấn Tự đ&aacute;nh gi&aacute; Chương tr&igrave;nh đ&agrave;o tạo theo Bộ ti&ecirc;u chuẩn AUN-QA (4.0) (Cả ng&agrave;y)</span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Th&agrave;nh phần theo c&aacute;c Quyết định:<a href=\"/uploads/LichCongTac/12_2026/753_QD_DHKT (2).pdf\"> 753/QĐ-ĐHKT;</a> <a href=\"/uploads/LichCongTac/12_2026/895_QD_DHKT.pdf\">895/QĐ-ĐHKT</a>; <a href=\"/uploads/LichCongTac/12_2026/598_QD_DHKT (1).pdf\">598/QĐ-ĐHKT</a>; <a href=\"/uploads/LichCongTac/12_2026/894_QD_DHKT.pdf\">894/QĐ-ĐHKT</a></span></span></p>\n",
+      "stakeholder": "<p>Ban Thư k&yacute;, Tổ Quản l&yacute; th&ocirc;ng tin minh chứng, Nh&oacute;m Chuy&ecirc;n tr&aacute;ch, Tổ Đo lường CĐR theo<span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\"> theo c&aacute;c Quyết định:<a href=\"/uploads/LichCongTac/12_2026/753_QD_DHKT (2).pdf\"> 753/QĐ-ĐHKT;</a> <a href=\"/uploads/LichCongTac/12_2026/895_QD_DHKT.pdf\">895/QĐ-ĐHKT</a>; <a href=\"/uploads/LichCongTac/12_2026/598_QD_DHKT (1).pdf\">598/QĐ-ĐHKT</a>; <a href=\"/uploads/LichCongTac/12_2026/894_QD_DHKT.pdf\">894/QĐ-ĐHKT</a></span></span></p>\n",
       "location": "Hội trường Nhà Hành chính",
       "host": "Phó Hiệu trưởng Phan Khoa Cương",
       "approved": "1",

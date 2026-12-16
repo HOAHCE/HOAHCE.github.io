@@ -1,32 +1,8 @@
 {
-  "updated": "2026-12-15T15:29:53Z",
-  "start": "2026-12-01",
-  "end": "2027-02-13",
+  "updated": "2026-12-16T08:43:17Z",
+  "start": "2026-12-02",
+  "end": "2027-02-14",
   "data": [
-    {
-      "id": "13259",
-      "sdate": "2026-12-01",
-      "stime": "08:00:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Hội nghị Kiểm điểm, đ&aacute;nh gi&aacute; tập thể v&agrave; c&aacute; nh&acirc;n Ban Thường vụ Đảng ủy Đại học Huế</span></span></p>\n",
-      "stakeholder": "<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">* Th&agrave;nh ủy Huế (c&oacute; giấy mời ri&ecirc;ng):</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- Đại diện Ban Thường vụ;</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- Đại diện Văn ph&ograve;ng, Ủy ban Kiểm tra v&agrave; c&aacute;c ban của Th&agrave;nh ủy.</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">* Đại học Huế</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- </span></span></span></span>Ủy vi&ecirc;n Ban Thường vụ Đảng ủy Đại học Huế<span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">;</span></span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- Ch&aacute;nh, Ph&oacute; Ch&aacute;nh Văn ph&ograve;ng Đảng v&agrave; Đo&agrave;n thể v&agrave; chuy&ecirc;n vi&ecirc;n c&oacute; li&ecirc;n quan.</span></span></p>\n",
-      "location": "Phòng họp I.2 Đại học Huế, số 01 Điện Biện Phủ, phường Thuận Hóa",
-      "host": "Bí thư Đảng ủy Đại học Huế",
-      "approved": "1",
-      "postdate": "2026-11-28 07:38:06",
-      "lang": "vn"
-    },
-    {
-      "id": "13261",
-      "sdate": "2026-12-01",
-      "stime": "17:00:00",
-      "content": "<p><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Khoa Quản trị kinh doanh</span></span> <span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Tổ chức Tổng kết năm học 2025-2026 v&agrave; đối thoại với Sinh vi&ecirc;n năm học 2026-2027</span></span></span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- <span style=\"background-color:yellow\">Đại diện Ban gi&aacute;m hiệu</span> (Ph&oacute; Hiệu trưởng Phan Khoa Cương)<br />\n- Đại diện c&aacute;c Ph&ograve;ng chức năng, Trung t&acirc;m<br />\nthuộc Trường<br />\n- Đại diện Đo&agrave;n Thanh ni&ecirc;n, Hội Sinh vi&ecirc;n<br />\n- To&agrave;n thể CBGV v&agrave; Sinh vi&ecirc;n c&aacute;c lớp<br />\nthuộc Khoa</span></span></p>\n",
-      "location": "Hội trường hành chính",
-      "host": "Trưởng khoa",
-      "approved": "1",
-      "postdate": "2026-11-28 07:39:29",
-      "lang": "vn"
-    },
     {
       "id": "13262",
       "sdate": "2026-12-02",
@@ -680,7 +656,7 @@
       "sdate": "2026-12-20",
       "stime": "07:30:00",
       "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Tập huấn Tự đ&aacute;nh gi&aacute; Chương tr&igrave;nh đ&agrave;o tạo theo Bộ ti&ecirc;u chuẩn AUN-QA (4.0) (Cả ng&agrave;y)</span></span></p>\n",
-      "stakeholder": "<p>Ban Thư k&yacute;, Tổ Quản l&yacute; th&ocirc;ng tin minh chứng, Nh&oacute;m Chuy&ecirc;n tr&aacute;ch, Tổ Đo lường CĐR theo<span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\"> theo c&aacute;c Quyết định:<a href=\"/uploads/LichCongTac/12_2026/753_QD_DHKT (2).pdf\"> 753/QĐ-ĐHKT;</a> <a href=\"/uploads/LichCongTac/12_2026/895_QD_DHKT.pdf\">895/QĐ-ĐHKT</a>; <a href=\"/uploads/LichCongTac/12_2026/598_QD_DHKT (1).pdf\">598/QĐ-ĐHKT</a>; <a href=\"/uploads/LichCongTac/12_2026/894_QD_DHKT.pdf\">894/QĐ-ĐHKT</a></span></span></p>\n",
+      "stakeholder": "<p>- Ban Thư k&yacute;, Tổ Quản l&yacute; th&ocirc;ng tin minh chứng, Nh&oacute;m Chuy&ecirc;n tr&aacute;ch, Tổ Đo lường CĐR theo<span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\"> theo c&aacute;c Quyết định:<a href=\"/uploads/LichCongTac/12_2026/753_QD_DHKT (2).pdf\"> 753/QĐ-ĐHKT;</a> <a href=\"/uploads/LichCongTac/12_2026/895_QD_DHKT.pdf\">895/QĐ-ĐHKT</a>; <a href=\"/uploads/LichCongTac/12_2026/598_QD_DHKT (1).pdf\">598/QĐ-ĐHKT</a>; <a href=\"/uploads/LichCongTac/12_2026/894_QD_DHKT.pdf\">894/QĐ-ĐHKT</a></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">-&nbsp;</span></span>CBGV quan t&acirc;m</p>\n",
       "location": "Hội trường Nhà Hành chính",
       "host": "Phó Hiệu trưởng Phan Khoa Cương",
       "approved": "1",

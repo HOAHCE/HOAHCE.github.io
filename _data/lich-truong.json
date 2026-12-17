@@ -1,44 +1,8 @@
 {
-  "updated": "2026-12-16T08:43:17Z",
-  "start": "2026-12-02",
-  "end": "2027-02-14",
+  "updated": "2026-12-17T10:10:10Z",
+  "start": "2026-12-03",
+  "end": "2027-02-15",
   "data": [
-    {
-      "id": "13262",
-      "sdate": "2026-12-02",
-      "stime": "08:00:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Họp giao ban th&aacute;ng 12/2026</span></span></p>\n",
-      "stakeholder": "<p style=\"margin-left:48px\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Ban Gi&aacute;m hiệu</span></span></span></span></p>\n\n<p style=\"margin-left:48px\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Thủ trưởng c&aacute;c đơn vị</span></span></span></span></p>\n\n<p style=\"margin-left:48px\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">B&iacute; thư đo&agrave;n TN</span></span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Chủ tịch Hội SV</span></span></p>\n",
-      "location": "Phòng họp 3",
-      "host": "Hiệu trưởng",
-      "approved": "1",
-      "postdate": "2026-11-28 07:39:56",
-      "lang": "vn"
-    },
-    {
-      "id": "13263",
-      "sdate": "2026-12-02",
-      "stime": "09:30:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Họp Ban soạn thảo Quy chế thực hiện d&acirc;n chủ cơ sở của Trường ĐHKT</span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Ban soạn thảo theo Quyết định số <a href=\"uploads/LichCongTac/11_2026/887_QD_DHKT.pdf\">887/QĐ-ĐHKT</a></span></span></p>\n",
-      "location": "Phòng họp 3",
-      "host": "Trưởng ban – Hiệu trưởng",
-      "approved": "1",
-      "postdate": "2026-11-28 07:40:23",
-      "lang": "vn"
-    },
-    {
-      "id": "13265",
-      "sdate": "2026-12-02",
-      "stime": "19:00:00",
-      "content": "<p><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Bế mạc giải Cầu l&ocirc;ng Đại học v&agrave; Cao đẳng Huế năm 2026</span></span></span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- Đại biểu mời;<br />\n- Ban tổ chức;<br />\n- C&aacute;c đo&agrave;n tham dự giải;<br />\n- C&aacute;n bộ giảng vi&ecirc;n v&agrave; sinh vi&ecirc;n quan t&acirc;m</span></span></p>\n",
-      "location": "Nhà thi đấu Khoa Giáo dục Thể chất, 52 Hồ Đắc Di",
-      "host": "Phó Hiệu trưởng Bùi Đức Tính",
-      "approved": "1",
-      "postdate": "2026-11-28 07:41:16",
-      "lang": "vn"
-    },
     {
       "id": "13266",
       "sdate": "2026-12-03",
@@ -589,18 +553,6 @@
       "host": "Trưởng tiểu ban - Phó Hiệu trưởng Bùi Đức Tính",
       "approved": "1",
       "postdate": "2026-12-11 17:42:30",
-      "lang": "vn"
-    },
-    {
-      "id": "13301",
-      "sdate": "2026-12-17",
-      "stime": "09:00:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Họp Ban soạn thảo Quy chế tuyển sinh v&agrave; đ&agrave;o tạo sau đại học tại Đại học Huế</span></span></p>\n",
-      "stakeholder": "<p style=\"text-align:justify\"><span style=\"font-size:12pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\"><span style=\"font-size:13.0pt\">* Đại học Huế</span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:12pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\"><span style=\"font-size:13.0pt\">- Th&agrave;nh vi&ecirc;n Ban soạn thảo theo Quyết định số </span><a href=\"https://qldh.hueuni.edu.vn/data/kyso/2026/8/QD_thanh_lap_Ban_soan_thao_quy_dinh_ve_tuyen_sinh_va_dao_tao_sau_dai_hoc4111.pdf\" target=\"_blank\"><span style=\"font-size:13.0pt\">1330/QĐ-ĐHH </span></a><span style=\"font-size:13.0pt\">&nbsp;ng&agrave;y 04/8/2026 của Gi&aacute;m đốc Đại học Huế.</span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Calibri&quot;,&quot;sans-serif&quot;\">* Mời: Đại diện l&atilde;nh đạo ph&ograve;ng đ&agrave;o tạo/đ&agrave;o tạo sau đại học c&aacute;c trường đại học th&agrave;nh vi&ecirc;n, c&aacute;c đơn vị trực thuộc v&agrave; thuộc c&oacute; đ&agrave;o tạo sau đại học.</span></span></p>\n",
-      "location": "Phòng họp I.2 Đại học Huế, số 01 Điện Biên Phủ, phường Thuận Hóa",
-      "host": "Giám đốc Đại học Huế, Trưởng Ban soạn thảo",
-      "approved": "1",
-      "postdate": "2026-12-11 17:35:26",
       "lang": "vn"
     },
     {

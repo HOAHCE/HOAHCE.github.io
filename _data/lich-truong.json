@@ -1,68 +1,8 @@
 {
-  "updated": "2026-12-17T10:10:10Z",
-  "start": "2026-12-03",
-  "end": "2027-02-15",
+  "updated": "2026-12-18T05:39:08Z",
+  "start": "2026-12-04",
+  "end": "2027-02-16",
   "data": [
-    {
-      "id": "13266",
-      "sdate": "2026-12-03",
-      "stime": "08:00:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Lịch tiếp c&ocirc;ng d&acirc;n</span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">-&nbsp;</span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"><span style=\"color:black\">Ph&oacute;&nbsp;Hiệu trưởng&nbsp;Phan Khoa Cương </span></span></span></span></span></p>\n\n<p><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">-&nbsp;<span style=\"color:black\">ThS. Nguyễn B&aacute; Tường chuy&ecirc;n vi&ecirc;n phụ tr&aacute;ch c&ocirc;ng t&aacute;c Kiểm tra &ndash; Ph&aacute;p chế, ph&ograve;ng TC-HC</span></span></span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">-&nbsp;CB, GV, NLĐ c&oacute; nhu cầu</span></span></p>\n",
-      "location": "Phòng Phó Hiệu trưởng Phan Khoa Cương",
-      "host": "Phó Hiệu trưởng Phan Khoa Cương",
-      "approved": "1",
-      "postdate": "2026-11-28 07:41:44",
-      "lang": "vn"
-    },
-    {
-      "id": "13267",
-      "sdate": "2026-12-03",
-      "stime": "08:00:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Tập huấn sử dụng phần mềm: Ph&acirc;n hệ thi đua, khen thưởng v&agrave; ph&acirc;n hệ chế độ ch&iacute;nh s&aacute;ch (n&acirc;ng lương thường xuy&ecirc;n, n&acirc;ng lương trước thười hạn, n&acirc;ng phụ cấp th&acirc;m ni&ecirc;n vượt khung, phụ cấp th&acirc;m ni&ecirc;n nh&agrave; gi&aacute;o, ...)</span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">* Đại học Huế<br />\n- Ban Tổ chức c&aacute;n bộ: L&atilde;nh đạo v&agrave; chuy&ecirc;n vi&ecirc;n c&oacute; li&ecirc;n quan;<br />\n- C&aacute;c văn ph&ograve;ng, ban chức năng: Đại diện l&atilde;nh đạo v&agrave; chuy&ecirc;n vi&ecirc;n phụ tr&aacute;ch c&ocirc;ng t&aacute;c thi đua khen thưởng, chế độ ch&iacute;nh s&aacute;ch.<br />\n* C&aacute;c trường đại học th&agrave;nh vi&ecirc;n v&agrave; c&aacute;c đơn vị trực thuộc:<br />\n- Đại diện l&atilde;nh đạo Ph&ograve;ng TC-HC/Ph&ograve;ng HCTH v&agrave; chuy&ecirc;n vi&ecirc;n phụ tr&aacute;ch c&ocirc;ng t&aacute;c thi đua khen thưởng, chế độ ch&iacute;nh s&aacute;ch.<br />\n* C&aacute;c trường, khoa, ph&acirc;n hiệu thuộc Đại học Huế:<br />\n- Đại diện l&atilde;nh đạo v&agrave; chuy&ecirc;n vi&ecirc;n phụ tr&aacute;ch c&ocirc;ng t&aacute;c thi đua khen thưởng, chế độ ch&iacute;nh s&aacute;ch.</span></span></p>\n",
-      "location": "Hội trường Đại học Huế, số 03 Lê Lợi, phường Thuận Hóa",
-      "host": "Lãnh đạo Ban Tổ chức cán bộ",
-      "approved": "1",
-      "postdate": "2026-11-28 07:42:12",
-      "lang": "vn"
-    },
-    {
-      "id": "13260",
-      "sdate": "2026-12-03",
-      "stime": "09:00:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Hội đồng x&aacute;c định danh mục đề tài khoa học v&agrave; c&ocirc;ng nghệ cấp cơ sở năm 2027</span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Th&agrave;nh vi&ecirc;n Hội đồng theo Quyết định số <a href=\"/uploads/LichCongTac/11_2026/879_QD_DHKT.pdf\">879/QĐ-ĐHKT</a></span></span></p>\n",
-      "location": "Phòng họp 2",
-      "host": "Chủ tịch HĐ- Phó Hiệu trưởng Bùi Đức Tính",
-      "approved": "1",
-      "postdate": "2026-11-28 07:38:46",
-      "lang": "vn"
-    },
-    {
-      "id": "13268",
-      "sdate": "2026-12-03",
-      "stime": "14:00:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Hội nghị Tổng kết tuyển sinh đại học hệ ch&iacute;nh quy Đại học Huế năm 2026 v&agrave; phương hướng triển khai c&ocirc;ng t&aacute;c tuyển sinh của Đại học Huế năm 2027</span></span></p>\n",
-      "stakeholder": "<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">* Đại học Huế</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- Th&agrave;nh vi&ecirc;n Hội đồng Tuyển sinh theo Quyết định số </span></span><a href=\"https://qldh.hueuni.edu.vn/data/kyso/2026/7/06_7_QD_kien_toan_HDTS_dai_hoc_nam_2026111.pdf\" target=\"_blank\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">1069/QĐ-ĐHH</span></span></a><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"> ng&agrave;y 07/07/2026 của Gi&aacute;m đốc Đại học Huế;</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- Thư k&yacute; Hội đồng Tuyển sinh theo Quyết định số </span></span><a href=\"https://qldh.hueuni.edu.vn/data/kyso/2026/1/QD01_TL_Ban_Thu_ky_HDTS_2026_va_To_giup_viec11.pdf\" target=\"_blank\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">01/QĐ-HĐTSĐH</span></span></a><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"> ng&agrave;y 08/01/2026 của Chủ tịch HĐTSĐH năm 2026;</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- C&aacute;c văn ph&ograve;ng v&agrave; ban chức năng: Đại diện l&atilde;nh đạo;</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- Đo&agrave;n kiểm tra theo Quyết định số </span></span><a href=\"https://qldh.hueuni.edu.vn/data/kyso/2026/6/Quyet_dinh_Kiem_tra_cong_tac_tuyen_sinh_Dai_hoc_he_chinh_quy_nam_2026_signed11.pdf\" target=\"_blank\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">941/QĐ-ĐHH</span></span></a><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"> ng&agrave;y 24/06/2026.</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">* C&aacute;c trường đại học th&agrave;nh vi&ecirc;n; trường, khoa, ph&acirc;n hiệu thuộc Đại học Huế</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- <span style=\"background-color:yellow\">Đại diện l&atilde;nh đạo đơn vị</span>; (Ph&oacute; Hiệu trưởng Phan Thanh Ho&agrave;n)</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- Đại diện l&atilde;nh đạo ph&ograve;ng/tổ/ bộ phận đ&agrave;o tạo v&agrave; chuy&ecirc;n vi&ecirc;n phụ tr&aacute;ch c&ocirc;ng t&aacute;c tuyển sinh đại học.</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">* C&aacute;c đại biểu theo giấy mời.</span></span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">* C&aacute;c c&aacute; nh&acirc;n c&oacute; t&ecirc;n trong danh s&aacute;ch khen thưởng của Gi&aacute;m đốc Đại học Huế.</span></span></p>\n",
-      "location": "Hội trường Đại học Huế, số 03 Lê Lợi, phường Thuận Hóa",
-      "host": "Giám đốc Đại học Huế, Chủ tịch Hội đồng tuyển sinh",
-      "approved": "1",
-      "postdate": "2026-11-28 07:42:44",
-      "lang": "vn"
-    },
-    {
-      "id": "13269",
-      "sdate": "2026-12-03",
-      "stime": "14:30:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">Tập huấn c&ocirc;ng t&aacute;c K&ecirc; khai t&agrave;i sản, thu nhập theo Nghị định 164/2026/NĐ-CP&nbsp;</span></span></p>\n",
-      "stakeholder": "<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">* B&aacute;o c&aacute;o vi&ecirc;n: UBKT Th&agrave;nh ủy Huế;</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">* Đại học Huế:</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- L&atilde;nh đạo Ban TCCB v&agrave; chuy&ecirc;n vi&ecirc;n c&oacute; li&ecirc;n quan.</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">* Trường đại học th&agrave;nh vi&ecirc;n, đơn vị trực thuộc v&agrave; thuộc:</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- <span style=\"background-color:yellow\">Đại diện l&atilde;nh đạo đơn vị</span>; (Ph&oacute; Hiệu trưởng Phan Khoa Cương)</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- Đại diện l&atilde;nh đạo Ph&ograve;ng/Tổ Tổ chức-H&agrave;nh ch&iacute;nh;</span></span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\">- Chuy&ecirc;n vi&ecirc;n phụ tr&aacute;ch c&ocirc;ng t&aacute;c k&ecirc; khai t&agrave;i sản thu nhập.</span></span></p>\n",
-      "location": "Phòng họp I.2 Đại học Huế, số 01 Điện Biên Phủ, phường Thuận Hoá",
-      "host": "Trưởng Ban Tổ chức cán bộ Đại học Huế",
-      "approved": "1",
-      "postdate": "2026-11-28 07:43:13",
-      "lang": "vn"
-    },
     {
       "id": "13270",
       "sdate": "2026-12-04",

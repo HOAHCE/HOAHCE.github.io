@@ -10,7 +10,7 @@
 # mốc cũng hiện trong bảng tuần. Bỏ một mốc: xoá cả khối của nó.
 # Đẩy lên main, khoảng 2 phút sau trang cập nhật (xem HUONG-DAN.md, mục 11).
 
-- date: "2026-12-19"
+- date: "2027-01-05"
   kind: deadline
   title: Hạn nộp lại phản biện bài báo PeerJ
   title_en: PeerJ paper revision resubmission deadline
@@ -39,3 +39,29 @@
   kind: deadline
   title: Hạn nộp báo cáo đề tài cơ sở ĐH Khoa học và ĐHH
   title_en: Institutional research project report deadline (University of Sciences and Hue University)
+
+# Kế hoạch tuần 21–25/12/2026
+- date: "2026-12-21"
+  kind: event
+  title: Hoàn thiện bản sửa bài báo PeerJ
+  title_en: Finalise PeerJ paper revision
+
+- date: "2026-12-21"
+  kind: event
+  title: Đọc nhận xét khoá luận tốt nghiệp
+  title_en: Read graduation thesis review comments
+
+- date: "2026-12-22"
+  kind: event
+  title: Sửa bài báo theo phản biện (Advances in Technology Innovation)
+  title_en: Revise paper per reviewer comments (Advances in Technology Innovation)
+
+- date: "2026-12-23"
+  kind: event
+  title: Rà soát hoạt động nhóm thực tập
+  title_en: Review internship group activities
+
+- date: "2026-12-24"
+  kind: event
+  title: Nộp bài báo cùng đồng tác giả
+  title_en: Submit co-authored paper

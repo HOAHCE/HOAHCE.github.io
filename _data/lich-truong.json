@@ -1,56 +1,8 @@
 {
-  "updated": "2026-12-21T10:55:15Z",
-  "start": "2026-12-07",
-  "end": "2027-02-19",
+  "updated": "2026-12-22T10:31:05Z",
+  "start": "2026-12-08",
+  "end": "2027-02-20",
   "data": [
-    {
-      "id": "13275",
-      "sdate": "2026-12-07",
-      "stime": "08:00:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Hội &yacute; Ban Gi&aacute;m hiệu v&agrave; Trưởng ph&ograve;ng TC-HC</span></span></p>\n",
-      "stakeholder": "<p style=\"margin-left:48px; text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Ban Gi&aacute;m hiệu</span></span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Trưởng ph&ograve;ng TC-HC</span></span></p>\n",
-      "location": "Phòng họp 1",
-      "host": "Hiệu trưởng",
-      "approved": "1",
-      "postdate": "2026-12-04 16:35:27",
-      "lang": "vn"
-    },
-    {
-      "id": "13277",
-      "sdate": "2026-12-07",
-      "stime": "14:00:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Họp Ban soạn thảo Đ&ecirc;̀ án tự chủ của Trường Đại học Kinh t&ecirc;́, Đại học Hu&ecirc;́</span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Ban soạn thảo theo Quyết định số <a href=\"/uploads/LichCongTac/12_2026/782_QD_DHKT (1).pdf\">782/QĐ-ĐHKT</a></span></span></p>\n",
-      "location": "Phòng họp 3",
-      "host": "Trưởng ban – Hiệu trưởng",
-      "approved": "1",
-      "postdate": "2026-12-04 16:37:12",
-      "lang": "vn"
-    },
-    {
-      "id": "13276",
-      "sdate": "2026-12-07",
-      "stime": "15:30:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Tiếp đ&oacute;n Ng&agrave;i Geogre Windsor, B&aacute; tước xứ St Andrews, Hiệu trưởng danh dự Đại học Greater Manchester, Vương quốc Anh</span></span></p>\n",
-      "stakeholder": "<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">* Đại học Greater Manchester:</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Ng&agrave;i Geogre Windsor, B&aacute; tước xứ St Andrews, Hiệu trưởng danh dự;</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- C&ocirc; Fozia Uddin, Gi&aacute;m đốc Ph&aacute;t triển đối t&aacute;c;</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- &Ocirc;ng William Hanbury-Tenison;</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">* Đại học Huế:</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Ph&oacute; Gi&aacute;m đốc Đỗ Thị Xu&acirc;n Dung;</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Ch&aacute;nh Văn ph&ograve;ng; đại diện L&atilde;nh đạo Ban ĐTCTSV;</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">-&nbsp; Ban KHCNQHQT: L&atilde;nh đạo v&agrave; chuy&ecirc;n vi&ecirc;n c&oacute; li&ecirc;n quan.</span></span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">* C&aacute;c trường ĐHYD, ĐHSP, ĐHKT, ĐHNT, ĐH Luật v&agrave; Trường KTCN: <span style=\"background-color:yellow\">Đại diện l&atilde;nh đạo.</span> (Ph&oacute; Hiệu trưởng B&ugrave;i Đức T&iacute;nh)</span></span></p>\n",
-      "location": "Phòng họp I.2 Đại học Huế, số 01 Điện Biên Phủ, phường Thuận Hóa",
-      "host": "Phó Giám đốc Đỗ Thị Xuân Dung",
-      "approved": "1",
-      "postdate": "2026-12-04 16:35:55",
-      "lang": "vn"
-    },
-    {
-      "id": "13278",
-      "sdate": "2026-12-07",
-      "stime": "15:30:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Họp r&agrave; so&aacute;t, điều chỉnh Quy định quản l&yacute; Quỹ tiền thưởng của Trường ĐHKT</span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Ban r&agrave; so&aacute;t, điều chỉnh theo Quyết định số <a href=\"/uploads/LichCongTac/12_2026/899_QD_DHKT.pdf\">899/QĐ-ĐHKT</a></span></span></p>\n",
-      "location": "Phòng họp 3",
-      "host": "Trưởng ban – Hiệu trưởng",
-      "approved": "1",
-      "postdate": "2026-12-04 16:38:46",
-      "lang": "vn"
-    },
     {
       "id": "13296",
       "sdate": "2026-12-08",
@@ -980,7 +932,7 @@
       "sdate": "2026-12-25",
       "stime": "14:00:00",
       "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Họp Đảng ủy Trường </span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Đảng ủy vi&ecirc;n</span></span></p>\n",
+      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Đảng ủy vi&ecirc;n</span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Chuy&ecirc;n vi&ecirc;n VPĐU</span></span></p>\n",
       "location": "Phòng họp 3",
       "host": "Bí thư Đảng ủy",
       "approved": "1",

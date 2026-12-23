@@ -1,32 +1,8 @@
 {
-  "updated": "2026-12-22T10:31:05Z",
-  "start": "2026-12-08",
-  "end": "2027-02-20",
+  "updated": "2026-12-23T10:30:03Z",
+  "start": "2026-12-09",
+  "end": "2027-02-21",
   "data": [
-    {
-      "id": "13296",
-      "sdate": "2026-12-08",
-      "stime": "16:30:00",
-      "content": "<p>Họp r&agrave; so&aacute;t, điều chỉnh Quy định quản l&yacute; Quỹ tiền thưởng của Trường ĐHKT (lần 2)</p>\n",
-      "stakeholder": "<p>Ban r&agrave; so&aacute;t, điều chỉnh theo Quyết định số <a href=\"https://hce.edu.vn/uploads/LichCongTac/12_2026/899_QD_DHKT.pdf\">899/QĐ-ĐHKT</a></p>\n",
-      "location": "Phòng họp 3",
-      "host": "Trưởng ban – Hiệu trưởng",
-      "approved": "1",
-      "postdate": "2026-12-08 10:23:14",
-      "lang": "vn"
-    },
-    {
-      "id": "13293",
-      "sdate": "2026-12-08",
-      "stime": "17:00:00",
-      "content": "<p>Họp Ban thư k&yacute; Hội Sinh vi&ecirc;n Đại học Huế mở rộng</p>\n",
-      "stakeholder": "<p>- C&aacute;c đồng ch&iacute; Ủy vi&ecirc;n Ban Thư k&yacute; Hội Sinh vi&ecirc;n Đại học Huế kh&oacute;a VI;</p>\n\n<p>- Chỉ tịch Hội Sinh vi&ecirc;n c&aacute;c đơn vị;</p>\n\n<p>- B&iacute; thư Đo&agrave;n c&aacute;c trường, khoa thuộc Đại học Huế.</p>\n",
-      "location": "Phòng họp I.2 Đại học Huế, số 01 Điện Biện Phủ, phường Thuận Hóa",
-      "host": "Chủ tịch Hội Sinh viên Đại học Huế ",
-      "approved": "1",
-      "postdate": "2026-12-04 21:34:52",
-      "lang": "vn"
-    },
     {
       "id": "13279",
       "sdate": "2026-12-09",
@@ -836,7 +812,7 @@
       "sdate": "2026-12-24",
       "stime": "14:00:00",
       "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Họp Ban Tổ chức Đảng ủy (Thẩm định hồ sơ quy hoạch)</span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Ban Tổ chức Đảng ủy</span></span></p>\n",
+      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Ban Tổ chức Đảng ủy</span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span>Thư k&yacute; tổ c&ocirc;ng t&aacute;c, TS. Nguyễn Thanh H&ugrave;ng</p>\n",
       "location": "Phòng họp 1",
       "host": "Trưởng Ban Tổ chức Đảng ủy",
       "approved": "1",
@@ -865,6 +841,18 @@
       "host": "Trưởng tiểu ban - Phó Hiệu trưởng Bùi Đức Tính",
       "approved": "1",
       "postdate": "2026-12-18 16:59:02",
+      "lang": "vn"
+    },
+    {
+      "id": "13361",
+      "sdate": "2026-12-25",
+      "stime": "08:00:00",
+      "content": "<p>Tọa đ&agrave;m Tập huấn triển khai thực hiện Th&ocirc;ng tư quy định Chuẩn cơ sở gi&aacute;o dục đại học.</p>\n",
+      "stakeholder": "<p>- Đại học Huế: Đại diện l&atilde;nh đạo v&agrave; chuy&ecirc;n vi&ecirc;n c&oacute; li&ecirc;n quan của Văn ph&ograve;ng v&agrave; c&aacute;c ban chức năng.</p>\n\n<p>- C&aacute;c đơn vị th&agrave;nh vi&ecirc;n, thuộc v&agrave; trực thuộc: Đại diện l&atilde;nh đạo v&agrave; chuy&ecirc;n vi&ecirc;n ph&ograve;ng phụ tr&aacute;ch c&ocirc;ng t&aacute;c bảo đảm chất lượng, đ&agrave;o tạo, tổ chức c&aacute;n bộ, kế hoạch - t&agrave;i ch&iacute;nh, khoa học c&ocirc;ng nghệ v&agrave; quản trị dữ liệu tr&ecirc;n Hệ thống cơ sở dữ liệu chuy&ecirc;n ng&agrave;nh về gi&aacute;o dục đại học<br />\n(HEMIS).</p>\n\n<p>*&nbsp; C&aacute;c Trường đại học th&agrave;nh vi&ecirc;n, Viện Đ&agrave;o tạo mở v&agrave; C&ocirc;ng nghệ th&ocirc;ng tin, Viện C&ocirc;ng nghệ sinh học, Ph&acirc;n hiệu Đại học Huế tại Quảng Trị họp trực tuyến theo đường dẫn: <a href=\"https://qr.cde.edu.vn/chuancsdldh\" rel=\"noopener\" target=\"_blank\">https://qr.cde.edu.vn/chuancsdldh</a>.</p>\n",
+      "location": "Trực tuyến",
+      "host": "Phó Giám đốc Trần Đăng Hòa",
+      "approved": "1",
+      "postdate": "2026-12-23 12:46:25",
       "lang": "vn"
     },
     {

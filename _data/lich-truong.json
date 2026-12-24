@@ -1,56 +1,8 @@
 {
-  "updated": "2026-12-23T10:30:03Z",
-  "start": "2026-12-09",
-  "end": "2027-02-21",
+  "updated": "2026-12-24T01:35:16Z",
+  "start": "2026-12-10",
+  "end": "2027-02-22",
   "data": [
-    {
-      "id": "13279",
-      "sdate": "2026-12-09",
-      "stime": "08:00:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Họp thảo lu&acirc;̣n Bản m&ocirc; tả c&ocirc;ng vi&ecirc;̣c và khung năng lực VTVL của vi&ecirc;n chức</span></span></p>\n",
-      "stakeholder": "<p style=\"margin-left:48px\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Ban giám hi&ecirc;̣u</span></span></span></span></p>\n\n<p style=\"margin-left:48px\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Trưởng các đơn vị thu&ocirc;̣c Trường</span></span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">ThS. Nguy&ecirc;̃n Mạnh Hùng</span></span></p>\n",
-      "location": "Phòng họp 3",
-      "host": "Hiệu trưởng",
-      "approved": "1",
-      "postdate": "2026-12-04 16:39:11",
-      "lang": "vn"
-    },
-    {
-      "id": "13280",
-      "sdate": "2026-12-09",
-      "stime": "14:00:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Họp x&eacute;t tốt nghiệp Thạc sĩ, đợt 4 năm 2026</span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Th&agrave;nh vi&ecirc;n Hội đồng theo Quyết định số <a href=\"/uploads/LichCongTac/12_2026/888_QD_DHKT.pdf\">888/QĐ-ĐHKT</a></span></span></p>\n",
-      "location": "Phòng họp 3",
-      "host": "Chủ tịch Hội đồng - Hiệu trưởng",
-      "approved": "1",
-      "postdate": "2026-12-04 16:39:50",
-      "lang": "vn"
-    },
-    {
-      "id": "13281",
-      "sdate": "2026-12-09",
-      "stime": "14:30:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Họp thống nhất Quy định quản l&yacute;, cấp ph&aacute;t, lưu trữ, số h&oacute;a v&agrave; tra cứu văn bằng chứng chỉ tại Trường Đại học Kinh tế, Đại học Huế</span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Ban soạn thảo theo Quyết định số <a href=\"/uploads/LichCongTac/12_2026/822_QD_DHKT.pdf\">822/QĐ-ĐHTK</a></span></span></p>\n",
-      "location": "Phòng họp 3",
-      "host": "Trưởng ban – Hiệu trưởng",
-      "approved": "1",
-      "postdate": "2026-12-04 17:06:25",
-      "lang": "vn"
-    },
-    {
-      "id": "13282",
-      "sdate": "2026-12-09",
-      "stime": "15:15:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Quy định về c&ocirc;ng t&aacute;c sinh vi&ecirc;n tại Trường Đại học Kinh tế, Đại học Huế</span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Ban soạn thảo theo Quyết định số <a href=\"/uploads/LichCongTac/12_2026/274_QD_DHKT (1).pdf\">274/QĐ-ĐHKT</a> &amp; <a href=\"/uploads/LichCongTac/12_2026/362_QD_DHKT (1).pdf\">362/QĐ-ĐHKT</a></span></span></p>\n",
-      "location": "Phòng họp 3",
-      "host": "Trưởng ban – Hiệu trưởng",
-      "approved": "1",
-      "postdate": "2026-12-04 17:08:33",
-      "lang": "vn"
-    },
     {
       "id": "13284",
       "sdate": "2026-12-10",

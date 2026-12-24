@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:35:16Z",
+  "updated": "2026-12-24T10:42:57Z",
   "start": "2026-12-10",
   "end": "2027-02-22",
   "data": [
@@ -832,6 +832,18 @@
       "lang": "vn"
     },
     {
+      "id": "13362",
+      "sdate": "2026-12-25",
+      "stime": "09:30:00",
+      "content": "<p>L&agrave;m việc với c&ocirc;ng ty Nam Việt về tiến độ triển khai phần mềm&nbsp;quản l&yacute; đ&agrave;o tạo v&agrave; h&agrave;nh ch&iacute;nh</p>\n",
+      "stakeholder": "<p>- Ban gi&aacute;m hiệu</p>\n\n<p>- Trưởng ph&ograve;ng TC - HC</p>\n\n<p>- Trưởng ph&ograve;ng KH - TC</p>\n\n<p>- ThS. Nguyễn Thanh Thiện</p>\n\n<p>- ThS. Đặng Xu&acirc;n Tr&iacute;</p>\n\n<p>- ThS. Nguyễn Ngọc Nam</p>\n",
+      "location": "Phòng họp 3",
+      "host": "Hiệu trưởng",
+      "approved": "1",
+      "postdate": "2026-12-24 11:23:01",
+      "lang": "vn"
+    },
+    {
       "id": "13354",
       "sdate": "2026-12-25",
       "stime": "09:30:00",
@@ -872,7 +884,7 @@
       "sdate": "2026-12-25",
       "stime": "14:00:00",
       "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Họp Đảng ủy Trường </span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Đảng ủy vi&ecirc;n</span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Chuy&ecirc;n vi&ecirc;n VPĐU</span></span></p>\n",
+      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Đảng ủy vi&ecirc;n</span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Chuy&ecirc;n vi&ecirc;n VPĐU</span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- ĐC. Nguyễn Thanh H&ugrave;ng - Thư k&yacute; tổ c&ocirc;ng t&aacute;c&nbsp;</span></span></p>\n",
       "location": "Phòng họp 3",
       "host": "Bí thư Đảng ủy",
       "approved": "1",

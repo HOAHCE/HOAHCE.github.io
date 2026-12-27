@@ -1,44 +1,8 @@
 {
-  "updated": "2026-12-26T10:21:39Z",
-  "start": "2026-12-12",
-  "end": "2027-02-24",
+  "updated": "2026-12-27T06:04:48Z",
+  "start": "2026-12-13",
+  "end": "2027-02-25",
   "data": [
-    {
-      "id": "13290",
-      "sdate": "2026-12-12",
-      "stime": "08:00:00",
-      "content": "<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Giao lưu văn h&oacute;a với sinh vi&ecirc;n Trường Đại học Quản l&yacute; Singapore</span></span></span></span></p>\n",
-      "stakeholder": "<p style=\"margin-left:48px; text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Đo&agrave;n Trường Đại học Quản l&yacute; Singapore (24 người)</span></span></span></span></p>\n\n<p style=\"margin-left:48px\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\"><span style=\"color:#ee0000\">- </span></span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\"><span style=\"color:#ee0000\">Ph&oacute; Hiệu trưởng B&ugrave;i Đức T&iacute;nh</span></span></span></span></span></p>\n\n<p style=\"margin-left:48px; text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Trưởng Ph&ograve;ng KH,CN &amp; HTQT</span></span></span></span></p>\n\n<p style=\"margin-left:48px; text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">B&iacute; thư v&agrave; Ph&oacute; B&iacute; thư Đo&agrave;n thanh ni&ecirc;n;</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:12pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\"><span style=\"font-size:13.0pt\">- </span><span style=\"font-size:13.0pt\">B&iacute; thư v&agrave; Ph&oacute; b&iacute; thư LCĐ Khoa Quản trị Kinh doanh</span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:12pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\"><span style=\"font-size:13.0pt\">- </span><span style=\"font-size:13.0pt\">ĐC. Trương Nguyễn Trung Hiếu, Ph&oacute; Chủ tịch Hội sinh vi&ecirc;n</span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:12pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\"><span style=\"font-size:13.0pt\">- </span><span style=\"font-size:13.0pt\">Sinh vi&ecirc;n tham gia v&agrave; hỗ trợ tổ chức chương tr&igrave;nh giao lưu</span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Calibri&quot;,&quot;sans-serif&quot;\">Sinh vi&ecirc;n quan t&acirc;m.</span></span></p>\n",
-      "location": "Hội trường nhà hành chính",
-      "host": "Đại diện Ban Giám hiệu",
-      "approved": "1",
-      "postdate": "2026-12-04 17:12:19",
-      "lang": "vn"
-    },
-    {
-      "id": "13295",
-      "sdate": "2026-12-12",
-      "stime": "09:00:00",
-      "content": "<p>Tư vấn du học - hướng nghiệp cho học sinh&nbsp;Trường THPT Đ&agrave;o Duy Từ,&nbsp;tỉnh Quảng Trị</p>\n",
-      "stakeholder": "<p>- Đại diện L&atilde;nh đạo v&agrave; học sinh Trường THPT Đ&agrave;o Duy Từ&nbsp;</p>\n\n<p>- Hiệu trưởng</p>\n\n<p>- ThS. Nguyễn Thị Ho&agrave;ng Oanh</p>\n\n<p>- ThS. Nguyễn Đức Phương</p>\n\n<p>- Đại diện L&atilde;nh đạo C&ocirc;ng ty TNHH Hiệp Ph&aacute;t</p>\n",
-      "location": "Trường THPT Đào Duy Từ, tỉnh Quảng Trị",
-      "host": "Hiệu trưởng",
-      "approved": "1",
-      "postdate": "2026-12-07 08:10:43",
-      "lang": "vn"
-    },
-    {
-      "id": "13294",
-      "sdate": "2026-12-12",
-      "stime": "14:00:00",
-      "content": "<p>Tư vấn du học - hướng nghiệp cho học sinh trường THPT Lệ Thuỷ, tỉnh Quảng Trị</p>\n",
-      "stakeholder": "<p>- Đại diện L&atilde;nh đạo v&agrave; học sinh trường THPT Lệ Thuỷ</p>\n\n<p>- Hiệu trưởng</p>\n\n<p>- ThS. Nguyễn Thị Ho&agrave;ng Oanh</p>\n\n<p>- ThS. Nguyễn Đức Phương</p>\n\n<p>- Đại diện L&atilde;nh đạo C&ocirc;ng ty TNHH Hiệp Ph&aacute;t</p>\n",
-      "location": "Trường THPT Lệ Thuỷ, tỉnh Quảng Trị",
-      "host": "Hiệu trưởng",
-      "approved": "1",
-      "postdate": "2026-12-07 08:08:19",
-      "lang": "vn"
-    },
     {
       "id": "13291",
       "sdate": "2026-12-13",

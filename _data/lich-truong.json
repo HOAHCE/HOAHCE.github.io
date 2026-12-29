@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T07:27:06Z",
+  "updated": "2026-12-29T17:25:36Z",
   "start": "2026-12-15",
   "end": "2027-02-27",
   "data": [
@@ -832,6 +832,18 @@
       "lang": "vn"
     },
     {
+      "id": "13383",
+      "sdate": "2026-12-30",
+      "stime": "14:00:00",
+      "content": "<p>Họp Đảng ủy Trường&nbsp;</p>\n",
+      "stakeholder": "<p>Đảng ủy vi&ecirc;n&nbsp;</p>\n",
+      "location": "Phòng họp 3 ",
+      "host": "Bí thư Đảng ủy ",
+      "approved": "1",
+      "postdate": "2026-12-29 16:27:21",
+      "lang": "vn"
+    },
+    {
       "id": "13372",
       "sdate": "2026-12-30",
       "stime": "16:00:00",
@@ -880,6 +892,18 @@
       "lang": "vn"
     },
     {
+      "id": "13382",
+      "sdate": "2026-12-31",
+      "stime": "10:30:00",
+      "content": "<p>Họp Hội đồng x&eacute;t, c&ocirc;ng nhận tốt nghiệp bậc Đại học đợt 4 năm 2026</p>\n",
+      "stakeholder": "<p>Theo Quyết định số 147/QĐ-ĐHKT &amp; 580/QĐ-ĐHKT</p>\n",
+      "location": "Phòng họp 3",
+      "host": "Hiệu trưởng",
+      "approved": "1",
+      "postdate": "2026-12-29 16:25:42",
+      "lang": "vn"
+    },
+    {
       "id": "13378",
       "sdate": "2026-12-31",
       "stime": "14:00:00",
@@ -896,7 +920,7 @@
       "sdate": "2026-12-31",
       "stime": "14:00:00",
       "content": "<p>Hội đồng nghiệm thu đề t&agrave;i cấp Đại học Huế - DHH2024, CNĐT: ThS. L&ecirc; Ngọc Anh Vũ</p>\n",
-      "stakeholder": "<p>Th&agrave;nh vi&ecirc;n Hội đồng theo quyết định</p>\n",
+      "stakeholder": "<p>Th&agrave;nh vi&ecirc;n Hội đồng theo<a href=\"/uploads/LichCongTac/12_2026/958_QD_DHKT_0001.pdf\"> quyết định</a></p>\n",
       "location": "Phòng họp 3",
       "host": "PGS.TS. Bùi Đức Tính",
       "approved": "1",
@@ -908,7 +932,7 @@
       "sdate": "2026-12-31",
       "stime": "15:30:00",
       "content": "<p>Hội đồng nghiệm thu đề t&agrave;i cấp cơ sở - DHH2024, CNĐT: PGS.TS. Phan Thanh Ho&agrave;n</p>\n",
-      "stakeholder": "<p>Th&agrave;nh vi&ecirc;n Hội đồng theo quyết định</p>\n",
+      "stakeholder": "<p>Th&agrave;nh vi&ecirc;n Hội đồng theo <a href=\"/uploads/LichCongTac/12_2026/957_QD_DHKT_0001 (1).pdf\">quyết định</a></p>\n",
       "location": "Phòng họp 3",
       "host": "PGS. TS. Bùi Đức Tính",
       "approved": "1",

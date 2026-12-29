@@ -1,32 +1,8 @@
 {
-  "updated": "2026-12-28T11:56:31Z",
-  "start": "2026-12-14",
-  "end": "2027-02-26",
+  "updated": "2026-12-29T07:27:06Z",
+  "start": "2026-12-15",
+  "end": "2027-02-27",
   "data": [
-    {
-      "id": "13299",
-      "sdate": "2026-12-14",
-      "stime": "08:00:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Hội &yacute; Ban Gi&aacute;m hiệu v&agrave; Trưởng ph&ograve;ng TC-HC</span></span></p>\n",
-      "stakeholder": "<p style=\"margin-left:48px; text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- </span></span><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Ban Gi&aacute;m hiệu</span></span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">- Trưởng ph&ograve;ng TC-HC</span></span></p>\n",
-      "location": "Phòng họp 1",
-      "host": "Hiệu trưởng",
-      "approved": "1",
-      "postdate": "2026-12-11 17:32:45",
-      "lang": "vn"
-    },
-    {
-      "id": "13300",
-      "sdate": "2026-12-14",
-      "stime": "14:00:00",
-      "content": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Họp thống nhất Đề &aacute;n tuyển sinh tr&igrave;nh độ đại học năm 2027</span></span></p>\n",
-      "stakeholder": "<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,&quot;serif&quot;\">Ban x&acirc;y dựng theo Quyết định số <a href=\"uploads/LichCongTac/12_2026/912_QD_DHKT.pdf\">912/QĐ-ĐHKT</a></span></span></p>\n",
-      "location": "Phòng họp 3",
-      "host": "Trưởng ban – Hiệu trưởng",
-      "approved": "1",
-      "postdate": "2026-12-11 17:34:55",
-      "lang": "vn"
-    },
     {
       "id": "13302",
       "sdate": "2026-12-15",
@@ -907,12 +883,36 @@
       "id": "13378",
       "sdate": "2026-12-31",
       "stime": "14:00:00",
-      "content": "<p>Tập huấn sử dụng phần mềm:&nbsp;</p>\n\n<p>1. Ph&acirc;n hệ Văn bản điều h&agrave;nh: Hướng dẫn c&aacute;c chức năng tr&igrave;nh k&yacute; văn bản, quản l&yacute; văn bản đi, văn bản đến v&agrave; c&aacute;c chức năng li&ecirc;n quan trong ph&acirc;n hệ.</p>\n\n<p>2. Ph&acirc;n hệ Quản l&yacute; nh&acirc;n sự: Hướng dẫn k&ecirc; khai, cập nhật th&ocirc;ng tin c&aacute;n bộ tr&ecirc;n Cổng nh&acirc;n sự.&nbsp;</p>\n\n<p>&nbsp;</p>\n",
+      "content": "<p>Tập huấn sử dụng phần mềm:&nbsp;</p>\n\n<p>14h00:&nbsp;Ph&acirc;n hệ Văn bản điều h&agrave;nh: Hướng dẫn c&aacute;c chức năng tr&igrave;nh k&yacute; văn bản, quản l&yacute; văn bản đi, văn bản đến v&agrave; c&aacute;c chức năng li&ecirc;n quan trong ph&acirc;n hệ.</p>\n\n<p>15h00:&nbsp;Ph&acirc;n hệ Quản l&yacute; nh&acirc;n sự: Hướng dẫn k&ecirc; khai, cập nhật th&ocirc;ng tin c&aacute;n bộ tr&ecirc;n Cổng nh&acirc;n sự.&nbsp;</p>\n\n<p>&nbsp;</p>\n",
       "stakeholder": "<p>- C&ocirc;ng ty Nam Việt</p>\n\n<p>- Ban gi&aacute;m hiệu</p>\n\n<p>- Trưởng/ ph&oacute; c&aacute;c đơn vị</p>\n\n<p>- Chuy&ecirc;n vi&ecirc;n c&aacute;c ph&ograve;ng, khoa</p>\n\n<p>Lưu &yacute;: Thầy c&ocirc; mang&nbsp;theo laptop để thực h&agrave;nh</p>\n",
       "location": "Hội trường Nhà Hành chính",
       "host": "Hiệu trưởng",
       "approved": "1",
       "postdate": "2026-12-28 16:56:21",
+      "lang": "vn"
+    },
+    {
+      "id": "13380",
+      "sdate": "2026-12-31",
+      "stime": "14:00:00",
+      "content": "<p>Hội đồng nghiệm thu đề t&agrave;i cấp Đại học Huế - DHH2024, CNĐT: ThS. L&ecirc; Ngọc Anh Vũ</p>\n",
+      "stakeholder": "<p>Th&agrave;nh vi&ecirc;n Hội đồng theo quyết định</p>\n",
+      "location": "Phòng họp 3",
+      "host": "PGS.TS. Bùi Đức Tính",
+      "approved": "1",
+      "postdate": "2026-12-29 07:45:27",
+      "lang": "vn"
+    },
+    {
+      "id": "13381",
+      "sdate": "2026-12-31",
+      "stime": "15:30:00",
+      "content": "<p>Hội đồng nghiệm thu đề t&agrave;i cấp cơ sở - DHH2024, CNĐT: PGS.TS. Phan Thanh Ho&agrave;n</p>\n",
+      "stakeholder": "<p>Th&agrave;nh vi&ecirc;n Hội đồng theo quyết định</p>\n",
+      "location": "Phòng họp 3",
+      "host": "PGS. TS. Bùi Đức Tính",
+      "approved": "1",
+      "postdate": "2026-12-29 07:47:39",
       "lang": "vn"
     },
     {

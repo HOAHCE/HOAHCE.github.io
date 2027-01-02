@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T06:49:44Z",
+  "updated": "2027-01-02T16:26:49Z",
   "start": "2026-12-19",
   "end": "2027-03-03",
   "data": [
@@ -820,27 +820,27 @@
       "lang": "vn"
     },
     {
-      "id": "13386",
+      "id": "13387",
       "sdate": "2027-01-04",
       "stime": "14:00:00",
+      "content": "<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"><span style=\"color:black\">Tập huấn sử dụng phần mềm:&nbsp;</span></span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"><span style=\"color:black\">14h00:&nbsp;Ph&acirc;n hệ Văn bản điều h&agrave;nh: Hướng dẫn c&aacute;c chức năng tr&igrave;nh k&yacute; văn bản, quản l&yacute; văn bản đi, văn bản đến v&agrave; c&aacute;c chức năng li&ecirc;n quan trong ph&acirc;n hệ.</span></span></span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"><span style=\"color:black\">15h00:&nbsp;Ph&acirc;n hệ Quản l&yacute; nh&acirc;n sự: Hướng dẫn k&ecirc; khai, cập nhật th&ocirc;ng tin c&aacute;n bộ tr&ecirc;n Cổng nh&acirc;n sự.&nbsp;</span></span></span></p>\n",
+      "stakeholder": "<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"><span style=\"color:black\">- C&ocirc;ng ty Nam Việt</span></span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"><span style=\"color:black\">- Ban gi&aacute;m hiệu</span></span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"><span style=\"color:black\">- Trưởng/ ph&oacute; c&aacute;c đơn vị</span></span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"><span style=\"color:black\">- Chuy&ecirc;n vi&ecirc;n c&aacute;c ph&ograve;ng, khoa</span></span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"><span style=\"color:black\">Lưu &yacute;: Thầy c&ocirc; mang&nbsp;theo laptop để thực h&agrave;nh</span></span></span></span></span></p>\n",
+      "location": "Hội trường Nhà Hành chính",
+      "host": "Hiệu trưởng",
+      "approved": "1",
+      "postdate": "2027-01-02 12:43:33",
+      "lang": "vn"
+    },
+    {
+      "id": "13386",
+      "sdate": "2027-01-05",
+      "stime": "08:00:00",
       "content": "<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"><span style=\"color:black\">Tập huấn sử dụng phần mềm:&nbsp;</span></span></span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"><span style=\"color:black\">Ph&acirc;n hệ Quản l&yacute; khoa học: Hướng dẫn k&ecirc; khai nhập b&agrave;i b&aacute;o; đề t&agrave;i khoa học; S&aacute;ch, chương s&aacute;ch v&agrave; c&aacute;c chức năng li&ecirc;n quan trong ph&acirc;n hệ.</span></span></span></p>\n",
       "stakeholder": "<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"><span style=\"color:black\">- C&ocirc;ng ty Nam Việt</span></span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"><span style=\"color:black\">- Ban gi&aacute;m hiệu</span></span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"><span style=\"color:black\">- Trưởng/ ph&oacute; c&aacute;c đơn vị</span></span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"><span style=\"color:black\">- Chuy&ecirc;n vi&ecirc;n c&aacute;c ph&ograve;ng, khoa</span></span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"><span style=\"color:black\">- C&aacute;n bộ Giảng vi&ecirc;n</span></span></span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"><span style=\"color:black\">Lưu &yacute;: Thầy c&ocirc; mang&nbsp;theo laptop để thực h&agrave;nh</span></span></span></p>\n",
       "location": "Hội trường Nhà Hành chính",
       "host": "Hiệu trưởng",
       "approved": "1",
       "postdate": "2027-01-02 12:42:42",
-      "lang": "vn"
-    },
-    {
-      "id": "13387",
-      "sdate": "2027-01-05",
-      "stime": "08:00:00",
-      "content": "<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"><span style=\"color:black\">Tập huấn sử dụng phần mềm:&nbsp;</span></span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"><span style=\"color:black\">8h00:&nbsp;Ph&acirc;n hệ Văn bản điều h&agrave;nh: Hướng dẫn c&aacute;c chức năng tr&igrave;nh k&yacute; văn bản, quản l&yacute; văn bản đi, văn bản đến v&agrave; c&aacute;c chức năng li&ecirc;n quan trong ph&acirc;n hệ.</span></span></span></span></span></p>\n\n<p><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"><span style=\"color:black\">9h00:&nbsp;Ph&acirc;n hệ Quản l&yacute; nh&acirc;n sự: Hướng dẫn k&ecirc; khai, cập nhật th&ocirc;ng tin c&aacute;n bộ tr&ecirc;n Cổng nh&acirc;n sự.&nbsp;</span></span></span></p>\n",
-      "stakeholder": "<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"><span style=\"color:black\">- C&ocirc;ng ty Nam Việt</span></span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"><span style=\"color:black\">- Ban gi&aacute;m hiệu</span></span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"><span style=\"color:black\">- Trưởng/ ph&oacute; c&aacute;c đơn vị</span></span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"><span style=\"color:black\">- Chuy&ecirc;n vi&ecirc;n c&aacute;c ph&ograve;ng, khoa</span></span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:11pt\"><span style=\"font-family:Calibri,sans-serif\"><span style=\"font-size:13.0pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"><span style=\"color:black\">Lưu &yacute;: Thầy c&ocirc; mang&nbsp;theo laptop để thực h&agrave;nh</span></span></span></span></span></p>\n",
-      "location": "Hội trường Nhà Hành chính",
-      "host": "Hiệu trưởng",
-      "approved": "1",
-      "postdate": "2027-01-02 12:43:33",
       "lang": "vn"
     },
     {
